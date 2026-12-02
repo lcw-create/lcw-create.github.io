@@ -55,6 +55,12 @@ li{font-size:15px;line-height:1.6;color:#3A3A3A;margin-bottom:4px}
 .tl .it:last-child:before{display:none}
 .tl .it:after{content:"";position:absolute;left:0;top:4px;width:14px;height:14px;border-radius:50%;background:#F4F1EA;border:3px solid #181818;box-sizing:border-box}
 .tl .d{font-weight:800;font-size:16px}
+.part{border-top:1.5px solid #181818;padding-top:22px;margin-top:48px}
+.part h2{font-size:26px;letter-spacing:-0.4px}
+.chap{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.chap .no{display:inline-flex;align-items:center;justify-content:center;min-width:32px;height:28px;padding:0 10px;border-radius:999px;background:#181818;color:#fff;font-size:13px;font-weight:800}
+.chap .no.line{background:transparent;color:#181818;border:1.5px solid #181818}
+.chap .t{font-size:14px;font-weight:700;color:#68645E}
 .note{background:#ECE7DD;border-radius:16px;padding:14px 16px;font-size:13px;line-height:1.6;color:#3A3A3A;margin-top:28px}
 .app{margin-top:40px;background:#fff;border-radius:24px;overflow:hidden}
 .app img.hero{display:block;width:100%;height:auto}
@@ -86,7 +92,8 @@ footer{font-size:12px;color:#68645E;line-height:1.7;margin-top:28px;border-top:1
   <div class="card dark"><div class="k">양도세 공제 한도</div><div class="v">2028년 20억 원, 2029년부터 10억 원</div></div>
 </div>
 
-<section>
+<section class="part">
+  <div class="chap"><span class="no">01</span><span class="t">보유할 때</span></div>
   <h2>종합부동산세</h2>
   <p>보유하는 동안 내는 세금부터 달라집니다. 2027년분 종부세부터 적용되며, 과세기준일은 2027년 6월 1일입니다.</p>
   <h3>거주 1주택은 14억 원까지 공제</h3>
@@ -117,7 +124,8 @@ footer{font-size:12px;color:#68645E;line-height:1.7;margin-top:28px;border-top:1
   </ul>
 </section>
 
-<section>
+<section class="part">
+  <div class="chap"><span class="no line">공통</span><span class="t">두 세금에 함께 적용</span></div>
   <h2>부득이한 비거주 기간의 거주 인정</h2>
   <p>1년 이상 거주한 뒤 취학, 근무, 질병 치료 같은 부득이한 사유로 이사한 경우, 비거주 기간을 최장 4년까지 거주기간으로 인정합니다. 정부안은 3년이었으나 국회에서 4년으로 늘었습니다.</p>
   <ul>
@@ -126,7 +134,8 @@ footer{font-size:12px;color:#68645E;line-height:1.7;margin-top:28px;border-top:1
   </ul>
 </section>
 
-<section>
+<section class="part">
+  <div class="chap"><span class="no">02</span><span class="t">팔 때</span></div>
   <h2>양도소득세</h2>
   <p>팔 때 내는 세금은 2028년부터 단계적으로 달라집니다. 1세대 1주택 장기보유특별공제가 거주기간 중심으로 개편되고, 이름도 장기거주 소득공제로 바뀝니다.</p>
   <h3>보유기간보다 거주기간</h3>
@@ -137,7 +146,6 @@ footer{font-size:12px;color:#68645E;line-height:1.7;margin-top:28px;border-top:1
     <tr class="hl"><td>2029년부터</td><td>거주 8%</td><td class="num">10억 원</td></tr>
   </table>
   <p style="margin-top:8px;font-size:14px">10년 기준 최대 공제율 80%는 그대로입니다. 2029년부터는 거주하지 않은 보유기간이 공제되지 않습니다.</p>
-
 
   <h3>10년 보유, 2년 거주한 경우</h3>
   <div class="grid3">
@@ -161,7 +169,7 @@ footer{font-size:12px;color:#68645E;line-height:1.7;margin-top:28px;border-top:1
   </div>
 </section>
 
-<section>
+<section class="part">
   <h2>기억해 둘 날짜 네 개</h2>
   <div class="tl">
     <div class="it"><div class="d">2027년 1월 1일</div><p>종부세 새 기준 시작, 6월 1일 기준 보유분부터</p></div>
