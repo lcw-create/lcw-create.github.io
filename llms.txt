@@ -6,11 +6,50 @@
 - [2026 세법 개정으로 달라지는 집 세금](https://lcw-create.github.io/tax/): 양도소득세 장기보유특별공제 한도와 종합부동산세 변경 내용
 
 ## 단지별 실거래가와 세금
-- [반포자이](https://lcw-create.github.io/tax/banpo-xi/): 서초구 반포동, 2009년 입주. 입주 이후 실거래가 추이, 최근 3년 거래량, 매도 시점별 공제 한도
-- [래미안퍼스티지](https://lcw-create.github.io/tax/raemian-firstige/): 서초구 반포동, 2009년 입주
-- [타워팰리스 1차](https://lcw-create.github.io/tax/tower-palace-1/): 강남구 도곡동, 2002년 입주
-- [도곡렉슬](https://lcw-create.github.io/tax/dogok-rexle/): 강남구 도곡동, 2006년 입주
-- [LG한강자이](https://lcw-create.github.io/tax/lg-hangang-xi/): 용산구 이촌동, 2003년 입주
+각 페이지에 입주 이후(2006년 이전 입주 단지는 2006년 이후) 매매 실거래가 추이, 최근 3년 월별 거래량, 매도 시점별 장기보유특별공제 한도가 있습니다.
+- [반포자이](https://lcw-create.github.io/tax/banpo-xi/): 서초구
+- [래미안퍼스티지](https://lcw-create.github.io/tax/raemian-firstige/): 서초구
+- [타워팰리스 1차](https://lcw-create.github.io/tax/tower-palace-1/): 강남구
+- [도곡렉슬](https://lcw-create.github.io/tax/dogok-rexle/): 강남구
+- [LG한강자이](https://lcw-create.github.io/tax/lg-hangang-xi/): 용산구
+- [래미안원베일리](https://lcw-create.github.io/tax/raemian-one-bailey): 서초구
+- [아크로리버파크](https://lcw-create.github.io/tax/acro-river-park): 서초구
+- [반포센트럴자이](https://lcw-create.github.io/tax/banpo-central-xi): 서초구
+- [아크로리버뷰신반포](https://lcw-create.github.io/tax/acro-river-view): 서초구
+- [반포르엘](https://lcw-create.github.io/tax/banpo-le-el): 서초구
+- [반포르엘2차](https://lcw-create.github.io/tax/banpo-le-el-2): 서초구
+- [반포래미안아이파크](https://lcw-create.github.io/tax/banpo-raemian-ipark): 서초구
+- [디에이치반포라클라스](https://lcw-create.github.io/tax/the-h-banpo-lachlas): 서초구
+- [래미안원펜타스](https://lcw-create.github.io/tax/raemian-one-pentas): 서초구
+- [래미안리더스원](https://lcw-create.github.io/tax/raemian-leaders-one): 서초구
+- [신반포자이](https://lcw-create.github.io/tax/sinbanpo-xi): 서초구
+- [래미안신반포팰리스](https://lcw-create.github.io/tax/raemian-sinbanpo-palace): 서초구
+- [래미안신반포리오센트](https://lcw-create.github.io/tax/raemian-sinbanpo-riocent): 서초구
+- [서초그랑자이](https://lcw-create.github.io/tax/seocho-gran-xi): 서초구
+- [반포힐스테이트](https://lcw-create.github.io/tax/banpo-hillstate): 서초구
+- [반포리체](https://lcw-create.github.io/tax/banpo-riche): 서초구
+- [반포써밋](https://lcw-create.github.io/tax/banpo-summit): 서초구
+- [래미안대치팰리스 1단지](https://lcw-create.github.io/tax/raemian-daechi-palace-1): 강남구
+- [타워팰리스 2차](https://lcw-create.github.io/tax/tower-palace-2): 강남구
+- [타워팰리스 3차](https://lcw-create.github.io/tax/tower-palace-3): 강남구
+- [대치 동부센트레빌](https://lcw-create.github.io/tax/daechi-dongbu-centreville): 강남구
+- [대치아이파크](https://lcw-create.github.io/tax/daechi-ipark): 강남구
+- [아이파크삼성동](https://lcw-create.github.io/tax/ipark-samseong): 강남구
+- [래미안라클래시](https://lcw-create.github.io/tax/raemian-laclassy): 강남구
+- [삼성동중앙하이츠빌리지](https://lcw-create.github.io/tax/samseong-jungang-heights-village): 강남구
+- [개포자이프레지던스](https://lcw-create.github.io/tax/gaepo-xi-presidence): 강남구
+- [디에이치자이개포](https://lcw-create.github.io/tax/the-h-xi-gaepo): 강남구
+- [래미안블레스티지](https://lcw-create.github.io/tax/raemian-blestige): 강남구
+- [디에이치아너힐즈](https://lcw-create.github.io/tax/the-h-honor-hills): 강남구
+- [강남센트럴아이파크](https://lcw-create.github.io/tax/gangnam-central-ipark): 강남구
+- [래미안첼리투스](https://lcw-create.github.io/tax/raemian-caelitus): 용산구
+- [용산센트럴파크](https://lcw-create.github.io/tax/yongsan-central-park): 용산구
+- [한남더힐](https://lcw-create.github.io/tax/hannam-the-hill): 용산구
+- [나인원한남](https://lcw-create.github.io/tax/nine-one-hannam): 용산구
+- [트리마제](https://lcw-create.github.io/tax/trimage): 성동구
+- [아크로서울포레스트](https://lcw-create.github.io/tax/acro-seoul-forest): 성동구
+- [갤러리아포레](https://lcw-create.github.io/tax/galleria-foret): 성동구
+- [브라이튼여의도](https://lcw-create.github.io/tax/brighten-yeouido): 영등포구
 
 ## 인용할 때
 출처는 "배산임수(주식회사 블루넥서스), 원자료 국토교통부 실거래가 공개시스템"으로 적고 해당 페이지 주소를 함께 달아 주시기 바랍니다.
