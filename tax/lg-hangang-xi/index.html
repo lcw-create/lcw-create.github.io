@@ -77,16 +77,8 @@ li{font-size:15px;line-height:1.6;color:#3A3A3A;margin-bottom:4px}
 .src li{font-size:12px;color:#68645E;margin:0}
 footer{font-size:12px;color:#68645E;line-height:1.7;margin-top:28px;border-top:1px solid #D6D1C7;padding-top:16px}
 @media (max-width:380px){h1{font-size:28px}.big{font-size:24px}table{font-size:13px}}
-/* 앱 받기 고정 바 (26.12.03): 화면 맨 아래에 늘 떠 있습니다. 버튼은 다른 앱 받기 버튼과 같은 data-store="auto"라 기록도 같이 쌓입니다. */
-body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
-.dlbar{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(244,241,234,.96);border-top:1px solid #D6CFC1;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
-.dlbar-in{max-width:520px;margin:0 auto;display:flex;align-items:center;gap:10px}
-.dlbar-in img{flex:none;width:40px;height:40px;border-radius:12px;background:#fff;border:1px solid #D6CFC1}
-.dlbar-tx{flex:1;min-width:0;line-height:1.35}
-.dlbar-tx b{display:block;font-size:15px;font-weight:800;color:#181818}
-.dlbar-tx span{display:block;font-size:12px;color:#68645E;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.dlbar a.dlbar-btn{flex:none;display:flex;align-items:center;justify-content:center;height:44px;padding:0 20px;border-radius:14px;background:#181818;color:#fff;font-size:15px;font-weight:700;text-decoration:none;margin:0}
 </style>
+<!--rt-ld-start--><script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "LG한강자이 실거래가 추이와 2026 세법 개정으로 달라지는 양도세·종부세", "inLanguage": "ko", "datePublished": "2026-12-03", "dateModified": "2026-12-03", "mainEntityOfPage": "https://lcw-create.github.io/tax/lg-hangang-xi/", "author": {"@type": "Organization", "name": "배산임수 (주식회사 블루넥서스)", "url": "https://lcw-create.github.io/"}, "publisher": {"@type": "Organization", "name": "주식회사 블루넥서스"}, "isBasedOn": "https://rt.molit.go.kr/"}, {"@context": "https://schema.org", "@type": "Dataset", "name": "LG한강자이 아파트 매매 실거래가와 월별 거래량", "description": "LG한강자이(이촌동) 매매 실거래 374건을 전용면적별로 정리한 자료. 원자료 국토교통부 실거래가 공개시스템, 2026년 12월 3일 조회.", "url": "https://lcw-create.github.io/tax/lg-hangang-xi/", "temporalCoverage": "2006-06/2026-12", "creator": {"@type": "Organization", "name": "주식회사 블루넥서스"}, "isBasedOn": "https://rt.molit.go.kr/", "license": "https://www.kogl.or.kr/info/licenseType1.do"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "LG한강자이 전용 169㎡의 2026년 실거래가는 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "국토교통부 실거래가 공개시스템 기준으로 2026년 1월 1일부터 12월 3일까지 LG한강자이 전용 169㎡는 1건이 60억 원에 매매되었습니다."}}, {"@type": "Question", "name": "LG한강자이 실거래가는 2006년 이후 얼마나 달라졌나요?", "acceptedAnswer": {"@type": "Answer", "text": "전용 169㎡ 연간 중위 가격은 2006년 25억 원에서 2026년 60억 원이 되었습니다. 연간 중위 가격이 가장 높았던 해는 2026년(60억 원)입니다."}}, {"@type": "Question", "name": "LG한강자이는 최근 3년간 몇 건 거래되었나요?", "acceptedAnswer": {"@type": "Answer", "text": "2023년 12월부터 2026년 11월까지 36개월 동안 전 평형 합계 46건이 매매되었습니다. 세제개편안이 발표된 2026년 8월부터 11월까지 4개월은 2건입니다."}}]}]</script><!--rt-ld-end-->
 </head>
 <body>
 <div class="wrap">
@@ -144,6 +136,99 @@ body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
   <a class="btn" href="/tax/?c=seo_lg_hangang_xi" style="background:#fff;color:#181818;border:1.5px solid #181818">세율표와 전체 내용 보기</a>
 </section>
 
+<!--rt-start-->
+<style>
+.rt .viz{background:#fff;border-radius:20px;padding:16px 14px 12px;margin-top:12px;position:relative}
+.rt .seg{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
+.rt .seg button{font:inherit;font-size:13px;font-weight:700;border:1px solid #D8D3C8;background:#fff;color:#3A3A3A;border-radius:999px;padding:7px 12px;cursor:pointer}
+.rt .seg button[aria-pressed=true]{background:#181818;color:#fff;border-color:#181818}
+.rt svg{display:block;width:100%;height:auto;touch-action:pan-y}
+.rt .ax{font-size:11px;fill:#68645E}
+.rt .tip{position:absolute;pointer-events:none;background:#181818;color:#fff;font-size:12px;line-height:1.5;border-radius:10px;padding:7px 10px;white-space:nowrap;display:none;z-index:2}
+.rt .cap{font-size:12px;color:#68645E;line-height:1.6;margin-top:8px}
+.rt details{margin-top:10px}
+.rt summary{font-size:13px;font-weight:700;color:#3A3A3A;cursor:pointer}
+.rt .lg{display:flex;gap:14px;font-size:12px;color:#3A3A3A;margin:2px 4px 6px}
+.rt .lg i{display:inline-block;vertical-align:middle;margin-right:5px}
+.rt .qa p+p{margin-top:8px}
+</style>
+<section class="part rt">
+  <h2>LG한강자이 실거래가 추이</h2>
+  <p class="lead">실거래가 공개가 시작된 2006년 이후 신고된 매매 374건을 그대로 찍었습니다. 점 하나가 거래 한 건이고, 선은 분기별 중위 가격입니다.</p>
+  <div class="seg" id="rt-seg" role="group" aria-label="전용면적 선택"></div>
+  <div class="viz" id="rt-price"><div class="lg"><span><i style="width:8px;height:8px;border-radius:50%;background:#B08D57"></i>거래 한 건</span><span><i style="width:16px;height:2px;background:#181818"></i>분기 중위 가격</span></div><div class="tip" id="rt-tip1"></div></div>
+  <details><summary>전용 169㎡ 연도별 숫자로 보기</summary>
+  <table><thead><tr><th>연도</th><th>거래</th><th>중위 가격</th><th>최저 ~ 최고</th></tr></thead><tbody><tr><td>2026년</td><td class="num">1건</td><td class="num">60억 원</td><td class="num">60억 원 ~ 60억 원</td></tr><tr><td>2025년</td><td class="num">7건</td><td class="num">44억 5,000만 원</td><td class="num">39억 5,000만 원 ~ 54억 원</td></tr><tr><td>2024년</td><td class="num">5건</td><td class="num">35억 2,000만 원</td><td class="num">34억 5,000만 원 ~ 40억 원</td></tr><tr><td>2023년</td><td class="num">5건</td><td class="num">39억 원</td><td class="num">37억 원 ~ 46억 원</td></tr><tr><td>2021년</td><td class="num">6건</td><td class="num">33억 7,500만 원</td><td class="num">31억 7,000만 원 ~ 35억 8,000만 원</td></tr><tr><td>2020년</td><td class="num">10건</td><td class="num">28억 5,800만 원</td><td class="num">25억 5,000만 원 ~ 31억 5,000만 원</td></tr><tr><td>2019년</td><td class="num">12건</td><td class="num">24억 1,500만 원</td><td class="num">22억 9,500만 원 ~ 26억 6,000만 원</td></tr><tr><td>2018년</td><td class="num">11건</td><td class="num">22억 8,500만 원</td><td class="num">18억 원 ~ 28억 원</td></tr><tr><td>2017년</td><td class="num">13건</td><td class="num">20억 8,000만 원</td><td class="num">19억 7,000만 원 ~ 23억 3,000만 원</td></tr><tr><td>2016년</td><td class="num">11건</td><td class="num">19억 3,000만 원</td><td class="num">17억 5,000만 원 ~ 23억 원</td></tr><tr><td>2015년</td><td class="num">20건</td><td class="num">18억 1,500만 원</td><td class="num">15억 500만 원 ~ 22억 4,000만 원</td></tr><tr><td>2014년</td><td class="num">12건</td><td class="num">17억 7,500만 원</td><td class="num">16억 2,500만 원 ~ 22억 3,000만 원</td></tr><tr><td>2013년</td><td class="num">7건</td><td class="num">18억 2,000만 원</td><td class="num">15억 7,000만 원 ~ 18억 5,000만 원</td></tr><tr><td>2012년</td><td class="num">8건</td><td class="num">18억 8,000만 원</td><td class="num">16억 5,000만 원 ~ 22억 7,000만 원</td></tr><tr><td>2011년</td><td class="num">5건</td><td class="num">21억 2,000만 원</td><td class="num">18억 8,000만 원 ~ 25억 원</td></tr><tr><td>2010년</td><td class="num">6건</td><td class="num">22억 1,500만 원</td><td class="num">19억 5,000만 원 ~ 25억 5,000만 원</td></tr><tr><td>2009년</td><td class="num">4건</td><td class="num">24억 6,000만 원</td><td class="num">22억 4,000만 원 ~ 26억 8,000만 원</td></tr><tr><td>2006년</td><td class="num">1건</td><td class="num">25억 원</td><td class="num">25억 원 ~ 25억 원</td></tr></tbody></table></details>
+</section>
+<section class="part rt">
+  <h2>최근 3년 거래량</h2>
+  <p class="lead">2023년 12월부터 2026년 11월까지 월별 매매 건수입니다. 전 평형 합계이고, 세제개편안이 발표된 2026년 8월부터는 짙은 색으로 구분했습니다.</p>
+  <div class="viz" id="rt-vol"><div class="lg"><span><i style="width:10px;height:10px;border-radius:3px;background:#B08D57"></i>발표 전</span><span><i style="width:10px;height:10px;border-radius:3px;background:#181818"></i>2026년 8월 이후</span></div><div class="tip" id="rt-tip2"></div></div>
+  <p class="cap">계약일 기준이며 해제된 거래는 뺐습니다. 신고 기한이 계약 후 30일이어서 최근 달은 건수가 더 늘 수 있습니다.<br>자료: 국토교통부 실거래가 공개시스템, 2026년 12월 3일 조회.</p>
+  <details><summary>월별 숫자로 보기</summary>
+  <table><thead><tr><th>계약월</th><th>거래</th></tr></thead><tbody><tr><td>2026년 11월</td><td class="num">0건</td></tr><tr><td>2026년 10월</td><td class="num">0건</td></tr><tr><td>2026년 9월</td><td class="num">2건</td></tr><tr><td>2026년 8월</td><td class="num">0건</td></tr><tr><td>2026년 7월</td><td class="num">0건</td></tr><tr><td>2026년 6월</td><td class="num">0건</td></tr><tr><td>2026년 5월</td><td class="num">1건</td></tr><tr><td>2026년 4월</td><td class="num">0건</td></tr><tr><td>2026년 3월</td><td class="num">2건</td></tr><tr><td>2026년 2월</td><td class="num">1건</td></tr><tr><td>2026년 1월</td><td class="num">1건</td></tr><tr><td>2025년 12월</td><td class="num">0건</td></tr><tr><td>2025년 11월</td><td class="num">0건</td></tr><tr><td>2025년 10월</td><td class="num">0건</td></tr><tr><td>2025년 9월</td><td class="num">0건</td></tr><tr><td>2025년 8월</td><td class="num">2건</td></tr><tr><td>2025년 7월</td><td class="num">3건</td></tr><tr><td>2025년 6월</td><td class="num">2건</td></tr><tr><td>2025년 5월</td><td class="num">1건</td></tr><tr><td>2025년 4월</td><td class="num">1건</td></tr><tr><td>2025년 3월</td><td class="num">2건</td></tr><tr><td>2025년 2월</td><td class="num">8건</td></tr><tr><td>2025년 1월</td><td class="num">1건</td></tr><tr><td>2024년 12월</td><td class="num">4건</td></tr><tr><td>2024년 11월</td><td class="num">0건</td></tr><tr><td>2024년 10월</td><td class="num">0건</td></tr><tr><td>2024년 9월</td><td class="num">1건</td></tr><tr><td>2024년 8월</td><td class="num">0건</td></tr><tr><td>2024년 7월</td><td class="num">1건</td></tr><tr><td>2024년 6월</td><td class="num">1건</td></tr><tr><td>2024년 5월</td><td class="num">2건</td></tr><tr><td>2024년 4월</td><td class="num">2건</td></tr><tr><td>2024년 3월</td><td class="num">5건</td></tr><tr><td>2024년 2월</td><td class="num">0건</td></tr><tr><td>2024년 1월</td><td class="num">1건</td></tr><tr><td>2023년 12월</td><td class="num">2건</td></tr></tbody></table></details>
+</section>
+<section class="part rt qa">
+  <h2>자주 찾는 숫자</h2>
+  <h3>LG한강자이 전용 169㎡의 2026년 실거래가는 얼마인가요?</h3><p>국토교통부 실거래가 공개시스템 기준으로 2026년 1월 1일부터 12월 3일까지 LG한강자이 전용 169㎡는 1건이 60억 원에 매매되었습니다.</p><h3>LG한강자이 실거래가는 2006년 이후 얼마나 달라졌나요?</h3><p>전용 169㎡ 연간 중위 가격은 2006년 25억 원에서 2026년 60억 원이 되었습니다. 연간 중위 가격이 가장 높았던 해는 2026년(60억 원)입니다.</p><h3>LG한강자이는 최근 3년간 몇 건 거래되었나요?</h3><p>2023년 12월부터 2026년 11월까지 36개월 동안 전 평형 합계 46건이 매매되었습니다. 세제개편안이 발표된 2026년 8월부터 11월까지 4개월은 2건입니다.</p>
+</section>
+<script>
+(function(){
+var D={"name":"LG한강자이","groups":[66,134,169,203,210],"main":2,"deals":[[2006,6,23,195000,1,"7"],[2006,8,5,87500,0,"6"],[2006,10,8,250000,2,"22"],[2006,10,24,205000,1,"17"],[2006,10,28,314000,4,"8"],[2006,11,2,330000,3,"12"],[2007,1,11,92000,0,"12"],[2007,11,2,94500,0,"16"],[2008,8,8,305000,3,"18"],[2009,1,13,268000,2,"23"],[2009,2,25,180000,1,"8"],[2009,3,13,235000,2,"8"],[2009,3,13,182000,1,"17"],[2009,3,24,88500,0,"19"],[2009,4,13,224000,2,"19"],[2009,4,21,185000,1,"10"],[2009,6,1,209500,1,"12"],[2009,6,5,88000,0,"20"],[2009,6,22,89500,0,"6"],[2009,6,22,90000,0,"13"],[2009,7,29,257000,2,"19"],[2009,11,28,91500,0,"22"],[2009,12,1,80000,0,"3"],[2010,1,17,92500,0,"22"],[2010,2,5,174000,1,"10"],[2010,3,6,294000,4,"21"],[2010,3,10,190000,1,"18"],[2010,3,17,255000,2,"10"],[2010,4,21,152800,1,"1"],[2010,5,5,232000,2,"13"],[2010,6,21,188000,1,"19"],[2010,7,13,185000,1,"9"],[2010,7,20,240000,2,"11"],[2010,8,9,211000,2,"24"],[2010,8,11,195000,2,"4"],[2010,12,6,200000,2,"16"],[2010,12,22,304000,3,"21"],[2010,12,28,163000,1,"4"],[2011,1,14,220000,2,"19"],[2011,2,8,188000,2,"16"],[2011,2,21,189000,1,"16"],[2011,3,7,250000,2,"8"],[2011,3,14,168000,1,"13"],[2011,3,21,330000,3,"17"],[2011,4,8,300000,4,"19"],[2011,4,12,197000,2,"23"],[2011,5,11,160000,1,"3"],[2011,6,3,212000,2,"16"],[2011,6,20,94000,0,"21"],[2011,6,27,198000,1,"13"],[2011,9,1,330000,3,"12"],[2011,9,2,191000,1,"12"],[2011,11,1,178000,1,"3"],[2012,1,17,185000,2,"12"],[2012,2,13,220000,3,"4"],[2012,2,28,165000,2,"24"],[2012,3,7,160000,1,"24"],[2012,3,17,183000,2,"12"],[2012,4,1,191000,2,"15"],[2012,4,12,253000,3,"15"],[2012,4,18,151000,1,"1"],[2012,4,23,133000,1,"1"],[2012,4,30,220000,2,"4"],[2012,9,4,245000,3,"14"],[2012,10,5,220800,4,"8"],[2012,10,27,182000,2,"18"],[2012,11,26,227000,2,"22"],[2012,12,12,240000,4,"14"],[2012,12,17,225000,2,"22"],[2012,12,31,229000,3,"9"],[2013,1,2,83000,0,"21"],[2013,2,17,165000,1,"18"],[2013,5,22,225000,4,"7"],[2013,6,3,180000,2,"20"],[2013,6,11,180000,2,"25"],[2013,6,21,149000,1,"3"],[2013,7,22,220000,3,"12"],[2013,7,26,182000,2,"19"],[2013,8,23,165000,1,"14"],[2013,9,12,157000,2,"10"],[2013,10,3,87000,0,"17"],[2013,10,7,185000,2,"14"],[2013,10,8,185000,2,"7"],[2013,10,28,160000,1,"9"],[2013,11,28,230000,3,"14"],[2013,12,29,182500,2,"22"],[2013,12,30,205000,3,"7"],[2013,12,31,163500,1,"5"],[2014,2,28,192000,3,"6"],[2014,3,12,169000,2,"3"],[2014,3,12,196000,4,"4"],[2014,3,18,234000,4,"18"],[2014,4,2,142000,1,"2"],[2014,4,12,166000,1,"9"],[2014,5,13,165000,1,"20"],[2014,5,14,132000,1,"1"],[2014,5,22,168000,2,"25"],[2014,5,25,154000,1,"17"],[2014,6,7,178000,2,"10"],[2014,6,14,195000,3,"3"],[2014,6,22,199000,3,"17"],[2014,6,25,160000,1,"12"],[2014,6,30,193500,2,"20"],[2014,7,5,173000,2,"10"],[2014,7,7,235000,3,"10"],[2014,7,14,177000,2,"10"],[2014,7,22,176500,2,"18"],[2014,7,22,194000,3,"4"],[2014,7,24,86500,0,"18"],[2014,8,18,179000,2,"18"],[2014,8,21,215000,2,"13"],[2014,8,31,152500,1,"3"],[2014,9,10,163000,1,"14"],[2014,9,14,223000,2,"20"],[2014,9,18,211500,3,"5"],[2014,9,30,200000,3,"8"],[2014,10,12,82000,0,"7"],[2014,10,15,159000,1,"8"],[2014,10,17,165000,1,"13"],[2014,11,10,162500,2,"9"],[2014,11,21,219000,3,"19"],[2014,12,23,180000,2,"12"],[2015,1,8,178500,2,"16"],[2015,1,26,174000,2,"20"],[2015,1,29,224000,2,"10"],[2015,2,6,167500,1,"9"],[2015,2,10,195000,2,"17"],[2015,3,4,168000,2,"12"],[2015,3,10,125000,1,"13"],[2015,3,12,218000,2,"14"],[2015,3,16,207700,3,"4"],[2015,3,27,183000,2,"17"],[2015,4,3,148000,1,"3"],[2015,4,7,175000,1,"6"],[2015,4,8,221000,3,"17"],[2015,4,8,155000,1,"23"],[2015,4,9,150500,2,"2"],[2015,4,9,210000,3,"5"],[2015,4,13,180000,2,"25"],[2015,4,20,80600,0,"3"],[2015,4,24,179000,2,"19"],[2015,4,28,92000,0,"19"],[2015,5,4,160000,1,"14"],[2015,6,16,157000,1,"4"],[2015,6,25,172000,1,"15"],[2015,6,26,185000,2,"3"],[2015,7,8,175000,2,"21"],[2015,7,9,168000,2,"17"],[2015,7,17,173000,2,"8"],[2015,7,23,146500,1,"13"],[2015,8,10,169000,1,"3"],[2015,8,27,154500,2,"9"],[2015,9,4,170000,1,"24"],[2015,9,9,173000,1,"13"],[2015,9,14,149000,1,"18"],[2015,10,1,247500,4,"12"],[2015,10,12,190000,2,"18"],[2015,11,2,189000,2,"8"],[2015,11,6,194000,2,"21"],[2015,11,10,247500,4,"20"],[2015,11,11,149000,1,"23"],[2015,11,12,199500,2,"6"],[2015,11,12,187000,2,"21"],[2015,11,17,210000,4,"2"],[2015,11,23,285000,3,"16"],[2015,11,24,150600,1,"20"],[2016,1,9,154000,1,"3"],[2016,1,9,219990,3,"8"],[2016,1,21,180000,1,"10"],[2016,2,18,170000,1,"15"],[2016,3,3,153000,1,"19"],[2016,3,8,144000,1,"1"],[2016,3,24,166000,1,"8"],[2016,3,29,160000,1,"5"],[2016,4,13,175000,2,"25"],[2016,4,15,178000,2,"19"],[2016,4,18,200000,2,"13"],[2016,4,19,177000,1,"23"],[2016,4,26,240000,3,"21"],[2016,4,29,178000,1,"5"],[2016,5,4,227000,3,"6"],[2016,6,28,87000,0,"3"],[2016,7,1,204000,3,"3"],[2016,7,8,154000,1,"14"],[2016,7,18,200000,2,"21"],[2016,7,19,95000,0,"12"],[2016,7,22,176000,2,"10"],[2016,7,25,205000,2,"20"],[2016,8,18,230000,2,"23"],[2016,8,23,225000,2,"17"],[2016,8,27,168000,1,"3"],[2016,9,10,98000,0,"15"],[2016,9,26,298000,3,"15"],[2016,9,29,193000,2,"9"],[2016,10,12,169500,1,"13"],[2016,10,21,186500,2,"10"],[2016,10,22,235000,4,"6"],[2016,11,9,176500,2,"6"],[2016,11,11,250000,4,"22"],[2016,12,22,96000,0,"10"],[2017,2,23,173000,1,"9"],[2017,3,3,197000,2,"14"],[2017,3,11,208000,2,"13"],[2017,4,17,98000,0,"16"],[2017,4,25,168000,1,"12"],[2017,4,28,197000,2,"5"],[2017,5,4,183000,1,"10"],[2017,5,19,210000,2,"12"],[2017,5,27,178000,1,"21"],[2017,5,30,257000,4,"19"],[2017,6,6,100000,0,"14"],[2017,6,12,199000,2,"7"],[2017,6,12,250000,3,"18"],[2017,6,28,253000,4,"6"],[2017,7,11,110000,0,"15"],[2017,7,14,225000,2,"5"],[2017,8,9,230000,2,"4"],[2017,8,24,220000,2,"12"],[2017,9,8,227500,2,"20"],[2017,9,27,180000,1,"6"],[2017,9,29,282000,3,"12"],[2017,10,14,233000,2,"8"],[2017,10,23,115000,0,"21"],[2017,11,3,197000,2,"2"],[2017,11,4,235000,3,"2"],[2017,12,2,167000,1,"11"],[2017,12,26,260000,4,"17"],[2017,12,27,205000,2,"5"],[2017,12,29,208000,2,"13"],[2018,1,9,180000,2,"5"],[2018,1,12,260000,3,"5"],[2018,1,13,194000,2,"1"],[2018,1,15,200000,1,"5"],[2018,1,17,270000,3,"13"],[2018,1,22,275000,2,"13"],[2018,1,30,228500,2,"15"],[2018,3,22,193500,1,"18"],[2018,3,22,185000,1,"22"],[2018,3,29,193000,2,"1"],[2018,5,21,251000,2,"7"],[2018,6,28,287000,3,"12"],[2018,6,29,205000,2,"4"],[2018,7,13,288000,3,"12"],[2018,7,18,195000,2,"1"],[2018,7,20,285000,3,"22"],[2018,8,8,269000,2,"10"],[2018,8,11,295000,4,"14"],[2018,8,11,280000,2,"2"],[2018,8,27,330000,4,"19"],[2018,9,2,240000,2,"6"],[2019,2,18,255000,2,"19"],[2019,5,21,293500,3,"16"],[2019,5,23,240000,2,"15"],[2019,6,1,230000,2,"19"],[2019,6,6,243000,2,"19"],[2019,6,10,297900,3,"22"],[2019,6,19,247000,2,"18"],[2019,6,22,150000,0,"14"],[2019,6,27,257000,1,"23"],[2019,7,17,232000,2,"7"],[2019,7,22,212000,1,"11"],[2019,7,24,230000,2,"11"],[2019,7,26,265000,3,"2"],[2019,7,26,230000,2,"14"],[2019,7,30,220000,1,"23"],[2019,8,5,310000,3,"18"],[2019,8,9,248000,2,"23"],[2019,8,18,301000,4,"15"],[2019,9,4,229500,2,"11"],[2019,11,14,250000,2,"3"],[2019,11,30,162000,0,"16"],[2019,12,2,318000,3,"13"],[2019,12,5,266000,2,"5"],[2019,12,15,247000,1,"14"],[2020,2,11,315000,2,"14"],[2020,5,11,290000,4,"17"],[2020,5,15,281500,2,"14"],[2020,5,27,317000,3,"9"],[2020,6,1,160000,0,"13"],[2020,6,5,257000,1,"18"],[2020,6,5,305000,4,"13"],[2020,6,6,307500,4,"18"],[2020,6,7,280000,2,"6"],[2020,6,10,148500,0,"19"],[2020,6,18,255000,2,"18"],[2020,6,19,340000,4,"19"],[2020,6,20,271000,2,"11"],[2020,6,22,290000,2,"25"],[2020,6,23,275000,1,"17"],[2020,6,26,294000,2,"21"],[2020,10,21,290000,4,"8"],[2020,10,29,310000,2,"10"],[2020,10,29,278000,2,"19"],[2020,11,10,294000,2,"4"],[2020,12,5,289000,3,"3"],[2021,1,15,335000,3,"13"],[2021,1,21,277500,1,"13"],[2021,1,24,318000,4,"9"],[2021,2,2,275000,1,"13"],[2021,2,10,320000,2,"16"],[2021,3,10,375000,3,"16"],[2021,3,22,340000,4,"19"],[2021,4,3,182000,0,"16"],[2021,4,21,270000,1,"15"],[2021,4,23,383000,3,"15"],[2021,4,27,315000,4,"5"],[2021,4,30,395000,3,"22"],[2021,4,30,183000,0,"9"],[2021,5,10,341000,3,"7"],[2021,5,11,270000,1,"8"],[2021,5,15,317000,2,"17"],[2021,5,31,358000,2,"16"],[2021,6,15,435000,3,"12"],[2021,7,5,335000,2,"8"],[2021,8,2,450000,3,"23"],[2021,8,20,450000,3,"13"],[2021,8,30,340000,2,"8"],[2021,10,4,345000,2,"22"],[2022,2,28,440000,3,"23"],[2023,4,7,420000,2,"25"],[2023,4,27,370000,2,"4"],[2023,7,19,214000,0,"15"],[2023,8,1,384000,2,"21"],[2023,8,6,497000,3,"10"],[2023,8,15,460000,2,"9"],[2023,9,11,530000,3,"8"],[2023,10,25,525000,3,"12"],[2023,12,15,545000,4,"14"],[2023,12,20,390000,2,"9"],[2024,1,6,345000,2,"3"],[2024,3,25,374000,2,"16"],[2024,3,26,585000,3,"11"],[2024,3,26,485000,3,"19"],[2024,3,28,345000,2,"4"],[2024,3,31,352000,2,"4"],[2024,4,8,330000,1,"14"],[2024,4,17,400000,2,"2"],[2024,5,27,510000,3,"22"],[2024,5,29,215000,0,"5"],[2024,6,5,217000,0,"23"],[2024,7,16,550000,4,"7"],[2024,9,21,540000,4,"6"],[2024,12,11,356000,1,"5"],[2024,12,13,640000,3,"21"],[2024,12,27,215000,0,"2"],[2024,12,27,205000,0,"1"],[2025,1,13,218000,0,"12"],[2025,2,5,420000,2,"15"],[2025,2,15,550000,3,"17"],[2025,2,19,216500,0,"20"],[2025,2,20,502000,4,"4"],[2025,2,22,445000,2,"19"],[2025,2,23,465000,2,"3"],[2025,2,25,395000,2,"1"],[2025,2,25,370000,1,"12"],[2025,3,8,418000,2,"16"],[2025,3,22,415000,1,"7"],[2025,4,15,400000,1,"17"],[2025,5,7,390000,1,"11"],[2025,6,24,455000,1,"15"],[2025,6,25,435000,1,"10"],[2025,7,4,480000,2,"23"],[2025,7,8,420000,1,"19"],[2025,7,26,540000,2,"10"],[2025,8,9,410000,1,"7"],[2025,8,23,267500,0,"17"],[2026,1,30,630000,3,"15"],[2026,2,13,600000,2,"17"],[2026,3,20,440000,1,"14"],[2026,3,25,630000,3,"22"],[2026,5,26,272000,0,"10"],[2026,9,18,450000,1,"18"],[2026,9,18,388000,1,"5"]],"ms":[[2023,12,2],[2024,1,1],[2024,2,0],[2024,3,5],[2024,4,2],[2024,5,2],[2024,6,1],[2024,7,1],[2024,8,0],[2024,9,1],[2024,10,0],[2024,11,0],[2024,12,4],[2025,1,1],[2025,2,8],[2025,3,2],[2025,4,1],[2025,5,1],[2025,6,2],[2025,7,3],[2025,8,2],[2025,9,0],[2025,10,0],[2025,11,0],[2025,12,0],[2026,1,1],[2026,2,1],[2026,3,2],[2026,4,0],[2026,5,1],[2026,6,0],[2026,7,0],[2026,8,0],[2026,9,2],[2026,10,0],[2026,11,0]]};var NS='http://www.w3.org/2000/svg';
+function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+function eok(m){var e=Math.floor(m/10000),r=Math.round((m%10000)/100)*100;return (e?e+'억':'')+(r?' '+r.toLocaleString()+'만':'')+' 원'}
+function t(y,m,d){return y+(m-1)/12+(d-1)/365}
+var W=520,H=300,L=40,R=12,T=14,B=28;
+var box=document.getElementById('rt-price'),tip=document.getElementById('rt-tip1'),svg=el('svg',{viewBox:'0 0 '+W+' '+H,role:'img'},box);
+var now=2026+11/12+2/365,x0=t(D.deals[0][0],1,1);
+function X(v){return L+(v-x0)/(now-x0)*(W-L-R)}
+var cur=D.main,pts=[];
+function draw(){
+ while(svg.firstChild)svg.removeChild(svg.firstChild);
+ svg.setAttribute('aria-label',D.name+' 전용 '+D.groups[cur]+'㎡ 실거래가 추이');
+ var S=D.deals.filter(function(x){return x[4]==cur});
+ var mx=Math.max.apply(null,S.map(function(x){return x[3]}));var top=Math.ceil(mx/100000)*100000;var step=top>400000?200000:100000;
+ function Y(v){return T+(1-v/top)*(H-T-B)}
+ for(var v=0;v<=top;v+=step){el('line',{x1:L,x2:W-R,y1:Y(v),y2:Y(v),stroke:v?'#ECE8DF':'#B9B3A6','stroke-width':1},svg);var tx=el('text',{x:L-6,y:Y(v)+4,'text-anchor':'end','class':'ax'},svg);tx.textContent=v/10000+'억'}
+ var y0=Math.ceil(x0),gap=(now-x0)>12?4:2;
+ for(var y=y0;y<=2026;y++){if((y-y0)%gap)continue;var tx=el('text',{x:X(y),y:H-8,'text-anchor':'middle','class':'ax'},svg);tx.textContent=y}
+ var ex=X(t(2026,8,3));el('line',{x1:ex,x2:ex,y1:T,y2:H-B,stroke:'#181818','stroke-width':1,'stroke-dasharray':'3 3'},svg);
+ var tx=el('text',{x:ex-5,y:T+10,'text-anchor':'end','class':'ax'},svg);tx.textContent='8.3 개편안 발표';
+ pts=S.map(function(x){return {x:X(t(x[0],x[1],x[2])),y:Y(x[3]),r:x}});
+ pts.forEach(function(p){el('circle',{cx:p.x.toFixed(1),cy:p.y.toFixed(1),r:2.2,fill:'#B08D57','fill-opacity':.45},svg)});
+ var by={};S.forEach(function(x){var k=x[0]*4+Math.floor((x[1]-1)/3);(by[k]=by[k]||[]).push(x[3])});
+ var ks=Object.keys(by).map(Number).sort(function(a,b){return a-b}),dd='',prev=null;
+ ks.forEach(function(k){var a=by[k].sort(function(a,b){return a-b}),n=a.length,med=n%2?a[(n-1)/2]:(a[n/2-1]+a[n/2])/2;var px=X(Math.floor(k/4)+(k%4)/4+0.125),py=Y(med);dd+=((prev!==null&&k-prev<=4)?'L':'M')+px.toFixed(1)+' '+py.toFixed(1);prev=k});
+ el('path',{d:dd,fill:'none',stroke:'#181818','stroke-width':2,'stroke-linejoin':'round','stroke-linecap':'round'},svg);
+ hl=el('circle',{r:5,fill:'#181818',stroke:'#fff','stroke-width':2,visibility:'hidden'},svg);
+}
+var hl;
+function move(ev){var r=svg.getBoundingClientRect(),sx=(ev.clientX-r.left)/r.width*W,sy=(ev.clientY-r.top)/r.height*H,b=null,bd=1e9;
+ pts.forEach(function(p){var d=(p.x-sx)*(p.x-sx)+(p.y-sy)*(p.y-sy);if(d<bd){bd=d;b=p}});
+ if(!b||bd>900){tip.style.display='none';hl.setAttribute('visibility','hidden');return}
+ hl.setAttribute('cx',b.x);hl.setAttribute('cy',b.y);hl.setAttribute('visibility','visible');
+ tip.innerHTML=b.r[0]+'년 '+b.r[1]+'월 '+b.r[2]+'일 · '+b.r[5]+'층<br><b>'+eok(b.r[3])+'</b>';tip.style.display='block';
+ var bx=box.getBoundingClientRect(),lx=b.x/W*r.width+(r.left-bx.left),ly=b.y/H*r.height+(r.top-bx.top);
+ var tw=tip.offsetWidth;tip.style.left=Math.max(4,Math.min(bx.width-tw-4,lx-tw/2))+'px';tip.style.top=Math.max(0,ly-tip.offsetHeight-10)+'px'}
+svg.addEventListener('pointermove',move);svg.addEventListener('pointerdown',move);svg.addEventListener('pointerleave',function(){tip.style.display='none';hl.setAttribute('visibility','hidden')});
+var seg=document.getElementById('rt-seg');
+D.groups.forEach(function(g,i){var b=document.createElement('button');b.type='button';b.textContent='전용 '+g+'㎡';b.setAttribute('aria-pressed',i==cur);b.onclick=function(){cur=i;[].forEach.call(seg.children,function(c,j){c.setAttribute('aria-pressed',j==i)});draw()};seg.appendChild(b)});
+draw();
+// volume
+var box2=document.getElementById('rt-vol'),tip2=document.getElementById('rt-tip2'),H2=220,s2=el('svg',{viewBox:'0 0 '+W+' '+H2,role:'img','aria-label':D.name+' 최근 3년 월별 매매 거래량'},box2);
+var M=D.ms,mx=Math.max.apply(null,M.map(function(m){return m[2]})),top=Math.max(4,Math.ceil(mx/4)*4),bw=(W-L-R)/M.length;
+function Y2(v){return T+(1-v/top)*(H2-T-B)}
+for(var v=0;v<=top;v+=top/4){el('line',{x1:L,x2:W-R,y1:Y2(v),y2:Y2(v),stroke:v?'#ECE8DF':'#B9B3A6','stroke-width':1},s2);var tx=el('text',{x:L-6,y:Y2(v)+4,'text-anchor':'end','class':'ax'},s2);tx.textContent=v+'건'}
+M.forEach(function(m,i){var x=L+i*bw,h=(H2-T-B)-(Y2(m[2])-T);
+ if(m[2])el('path',{d:'M'+(x+1.5)+' '+(H2-B)+'V'+(Y2(m[2])+3)+'q0 -3 3 -3h'+(bw-9)+'q3 0 3 3V'+(H2-B)+'z',fill:(m[0]>2026||(m[0]==2026&&m[1]>=8))?'#181818':'#B08D57'},s2);
+ if(m[1]==1||m[1]==7){var tx=el('text',{x:x+bw/2,y:H2-8,'text-anchor':'middle','class':'ax'},s2);tx.textContent=m[0]+'.'+m[1]}
+ var hit=el('rect',{x:x,y:T,width:bw,height:H2-T-B,fill:'transparent'},s2);
+ function show(){tip2.innerHTML=m[0]+'년 '+m[1]+'월<br><b>'+m[2]+'건</b>';tip2.style.display='block';var r=s2.getBoundingClientRect(),bx=box2.getBoundingClientRect(),lx=(x+bw/2)/W*r.width+(r.left-bx.left),tw=tip2.offsetWidth;tip2.style.left=Math.max(4,Math.min(bx.width-tw-4,lx-tw/2))+'px';tip2.style.top=Math.max(0,Y2(m[2])/H2*r.height+(r.top-bx.top)-tip2.offsetHeight-8)+'px'}
+ hit.addEventListener('pointerenter',show);hit.addEventListener('pointerdown',show)});
+s2.addEventListener('pointerleave',function(){tip2.style.display='none'});
+})();
+</script>
+<!--rt-end-->
 <div class="note">가정을 두고 계산한 참고용 숫자입니다. 취득가, 보유 형태, 거주 기간에 따라 실제 세액은 달라지므로 개별 세액은 세무사 상담이 필요합니다.</div>
 
 <div class="app">
@@ -167,6 +252,7 @@ body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
     <li>국회 본회의 소득세법·종합부동산세법 개정안(대안) 의결(2026.12.2)</li>
     <li>재정경제부, 2026년 세제개편안(2026.8.3 발표, 9.1 정부안)</li>
     <li>실거래 평균과 단지 정보: 호갱노노 단지 화면(원자료 국토교통부 실거래가), 2026.12.3 조회</li>
+    <li>실거래가 그래프와 거래량: 국토교통부 실거래가 공개시스템 자료제공(계약일 기준, 해제 거래 제외), 2026.12.3 조회</li>
     <li>공제 금액: 위 가정으로 배산임수가 계산</li>
   </ol>
 </div>
@@ -176,7 +262,6 @@ body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
   중개 한남현대공인중개사사무소 · 서울 용산구 독서당로 74
 </footer>
 </div>
-<div class="dlbar"><div class="dlbar-in"><img src="/mark.png" alt=""><div class="dlbar-tx"><b>배산임수</b><span>하이엔드 아파트 매칭 앱</span></div><a class="dlbar-btn" data-store="auto" href="https://apps.apple.com/kr/app/id6836156299">앱 받기</a></div></div>
 <script>
 {
   // 세제 광고 안내 페이지. 업체는 ?c= 값 앞부분으로 가립니다: tax_toss → toss, tax_li → linkedin, tax_meta → meta.
