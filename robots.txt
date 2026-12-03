@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lcw-create.github.io/sitemap.xml
