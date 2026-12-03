@@ -77,6 +77,15 @@ li{font-size:15px;line-height:1.6;color:#3A3A3A;margin-bottom:4px}
 .src li{font-size:12px;color:#68645E;margin:0}
 footer{font-size:12px;color:#68645E;line-height:1.7;margin-top:28px;border-top:1px solid #D6D1C7;padding-top:16px}
 @media (max-width:380px){h1{font-size:28px}.big{font-size:24px}table{font-size:13px}}
+/* 앱 받기 고정 바 (26.12.03): 화면 맨 아래에 늘 떠 있습니다. 버튼은 다른 앱 받기 버튼과 같은 data-store="auto"라 기록도 같이 쌓입니다. */
+body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+.dlbar{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(244,241,234,.96);border-top:1px solid #D6CFC1;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.dlbar-in{max-width:520px;margin:0 auto;display:flex;align-items:center;gap:10px}
+.dlbar-in img{flex:none;width:40px;height:40px;border-radius:12px;background:#fff;border:1px solid #D6CFC1}
+.dlbar-tx{flex:1;min-width:0;line-height:1.35}
+.dlbar-tx b{display:block;font-size:15px;font-weight:800;color:#181818}
+.dlbar-tx span{display:block;font-size:12px;color:#68645E;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dlbar a.dlbar-btn{flex:none;display:flex;align-items:center;justify-content:center;height:44px;padding:0 20px;border-radius:14px;background:#181818;color:#fff;font-size:15px;font-weight:700;text-decoration:none;margin:0}
 </style>
 <!--rt-ld-start--><script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "타워팰리스 3차 실거래가 추이와 2026 세법 개정으로 달라지는 양도세·종부세", "inLanguage": "ko", "datePublished": "2026-12-03", "dateModified": "2026-12-03", "mainEntityOfPage": "https://lcw-create.github.io/tax/tower-palace-3", "author": {"@type": "Organization", "name": "배산임수 (주식회사 블루넥서스)", "url": "https://lcw-create.github.io/"}, "publisher": {"@type": "Organization", "name": "주식회사 블루넥서스"}, "isBasedOn": "https://rt.molit.go.kr/"}, {"@context": "https://schema.org", "@type": "Dataset", "name": "타워팰리스 3차 아파트 매매 실거래가와 월별 거래량", "description": "타워팰리스 3차(도곡동) 매매 실거래 307건을 전용면적별로 정리한 자료. 원자료 국토교통부 실거래가 공개시스템, 2026년 12월 3일 조회.", "url": "https://lcw-create.github.io/tax/tower-palace-3", "temporalCoverage": "2006-07/2026-12", "creator": {"@type": "Organization", "name": "주식회사 블루넥서스"}, "isBasedOn": "https://rt.molit.go.kr/", "license": "https://www.kogl.or.kr/info/licenseType1.do"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "타워팰리스 3차 전용 141㎡의 2026년 실거래가는 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "국토교통부 실거래가 공개시스템 기준으로 2026년 1월 1일부터 12월 3일까지 타워팰리스 3차 전용 141㎡는 2건이 매매되었고, 중위 가격은 40억 7,500만 원, 범위는 37억 원에서 44억 5,000만 원입니다."}}, {"@type": "Question", "name": "타워팰리스 3차 실거래가는 2006년 이후 얼마나 달라졌나요?", "acceptedAnswer": {"@type": "Answer", "text": "전용 141㎡ 연간 중위 가격은 2007년 23억 6,500만 원에서 2026년 40억 7,500만 원이 되었습니다. 연간 중위 가격이 가장 높았던 해는 2025년(41억 8,000만 원)입니다."}}, {"@type": "Question", "name": "타워팰리스 3차는 최근 3년간 몇 건 거래되었나요?", "acceptedAnswer": {"@type": "Answer", "text": "2023년 12월부터 2026년 11월까지 36개월 동안 전 평형 합계 41건이 매매되었습니다. 세제개편안이 발표된 2026년 8월부터 11월까지 4개월은 0건입니다."}}]}]</script><!--rt-ld-end-->
 </head>
@@ -263,6 +272,7 @@ s2.addEventListener('pointerleave',function(){tip2.style.display='none'});
   중개 한남현대공인중개사사무소 · 서울 용산구 독서당로 74
 </footer>
 </div>
+<div class="dlbar"><div class="dlbar-in"><img src="/mark.png" alt=""><div class="dlbar-tx"><b>배산임수</b><span>하이엔드 아파트 매칭 앱</span></div><a class="dlbar-btn" data-store="auto" href="https://apps.apple.com/kr/app/id6836156299">앱 받기</a></div></div>
 <script>
 {
   // 세제 광고 안내 페이지. 업체는 ?c= 값 앞부분으로 가립니다: tax_toss → toss, tax_li → linkedin, tax_meta → meta.
