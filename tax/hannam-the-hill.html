@@ -86,6 +86,17 @@ body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
 .dlbar-tx b{display:block;font-size:15px;font-weight:800;color:#181818}
 .dlbar-tx span{display:block;font-size:12px;color:#68645E;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .dlbar a.dlbar-btn{flex:none;display:flex;align-items:center;justify-content:center;height:44px;padding:0 20px;border-radius:14px;background:#181818;color:#fff;font-size:15px;font-weight:700;text-decoration:none;margin:0}
+
+.cx{background:#fff;border-radius:20px;padding:18px 16px;margin-top:14px}
+.cx label{display:block;font-size:13px;font-weight:700;color:#3A3A3A;margin-top:12px}
+.cx label:first-of-type{margin-top:0}
+.cx .row{display:flex;align-items:center;gap:8px;margin-top:6px}
+.cx input{flex:1;min-width:0;font:inherit;font-size:17px;font-weight:700;color:#181818;border:1px solid #D6CFC1;border-radius:12px;padding:11px 12px;background:#FBFAF7;-moz-appearance:textfield}
+.cx input:focus{outline:2px solid #181818;outline-offset:1px}
+.cx .u{font-size:14px;color:#68645E;flex:none}
+.cx .hint{font-size:12px;color:#68645E;margin-top:4px}
+.cx table{margin-top:14px}
+.cx .msg{font-size:13px;color:#68645E;margin-top:10px;line-height:1.6}
 </style>
 <!--rt-ld-start--><script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "한남더힐 실거래가 추이와 2026 세법 개정으로 달라지는 양도세·종부세", "inLanguage": "ko", "datePublished": "2026-12-03", "dateModified": "2026-12-03", "mainEntityOfPage": "https://lcw-create.github.io/tax/hannam-the-hill", "author": {"@type": "Organization", "name": "배산임수 (주식회사 블루넥서스)", "url": "https://lcw-create.github.io/"}, "publisher": {"@type": "Organization", "name": "주식회사 블루넥서스"}, "isBasedOn": "https://rt.molit.go.kr/"}, {"@context": "https://schema.org", "@type": "Dataset", "name": "한남더힐 아파트 매매 실거래가와 월별 거래량", "description": "한남더힐(한남동) 매매 실거래 758건을 전용면적별로 정리한 자료. 원자료 국토교통부 실거래가 공개시스템, 2026년 12월 3일 조회.", "url": "https://lcw-create.github.io/tax/hannam-the-hill", "temporalCoverage": "2014-01/2026-12", "creator": {"@type": "Organization", "name": "주식회사 블루넥서스"}, "isBasedOn": "https://rt.molit.go.kr/", "license": "https://www.kogl.or.kr/info/licenseType1.do"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "한남더힐 전용 235㎡의 2026년 실거래가는 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "국토교통부 실거래가 공개시스템 기준으로 2026년 1월 1일부터 12월 3일까지 한남더힐 전용 235㎡는 2건이 매매되었고, 중위 가격은 128억 5,000만 원, 범위는 127억 원에서 130억 원입니다."}}, {"@type": "Question", "name": "한남더힐 실거래가는 입주 이후 얼마나 달라졌나요?", "acceptedAnswer": {"@type": "Answer", "text": "전용 235㎡ 연간 중위 가격은 2014년 41억 4,800만 원에서 2026년 128억 5,000만 원이 되었습니다. 연간 중위 가격이 가장 높았던 해는 2026년(128억 5,000만 원)입니다."}}, {"@type": "Question", "name": "한남더힐는 최근 3년간 몇 건 거래되었나요?", "acceptedAnswer": {"@type": "Answer", "text": "2023년 12월부터 2026년 11월까지 36개월 동안 전 평형 합계 41건이 매매되었습니다. 세제개편안이 발표된 2026년 8월부터 11월까지 4개월은 2건입니다."}}]}]</script><!--rt-ld-end-->
 </head>
@@ -122,6 +133,58 @@ body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
     <tr class="hl"><td>2029년부터</td><td class="num">10억 원</td></tr>
   </table>
   <p class="s">12억 원 초과분 양도차익 78억 1,200만 원에 공제율 80%를 적용했습니다. 2028년에는 42억 4,900만 원이 한도에 걸려 공제되지 않습니다. 2029년에는 52억 4,900만 원이 한도에 걸려 공제되지 않습니다.</p>
+<!--cx-start-->
+  <h3>내 취득가로 계산해 보기</h3>
+  <p class="s">취득가와 보유·거주 기간을 넣으면 양도 시기별 공제액이 바로 나옵니다.</p>
+  <div class="cx" id="cx">
+    <label for="cx-sell">양도가</label>
+    <div class="row"><input id="cx-sell" type="number" inputmode="decimal" step="0.1" min="0" value="127.7"><span class="u">억 원</span></div>
+    <label for="cx-buy">취득가</label>
+    <div class="row"><input id="cx-buy" type="number" inputmode="decimal" step="0.1" min="0" placeholder="예: 15.5"><span class="u">억 원</span></div>
+    <label for="cx-cost">취득세 등 필요경비</label>
+    <div class="row"><input id="cx-cost" type="number" inputmode="decimal" step="0.01" min="0" placeholder="예: 0.6"><span class="u">억 원</span></div>
+    <p class="hint">취득세, 중개보수, 법무사 비용처럼 살 때와 팔 때 든 비용입니다. 모르면 비워 두어도 됩니다.</p>
+    <label for="cx-year">취득한 해</label>
+    <div class="row"><input id="cx-year" type="number" inputmode="numeric" min="1970" max="2026" placeholder="예: 2012"><span class="u">년</span></div>
+    <label for="cx-live">실제 거주한 기간</label>
+    <div class="row"><input id="cx-live" type="number" inputmode="numeric" min="0" max="60" placeholder="예: 8"><span class="u">년</span></div>
+    <table id="cx-out" hidden>
+      <tr><th>양도 시기</th><th class="num">공제율</th><th class="num">공제받는 금액</th></tr>
+      <tr><td>2027년</td><td class="num" id="cx-r27"></td><td class="num" id="cx-d27"></td></tr>
+      <tr><td>2028년</td><td class="num" id="cx-r28"></td><td class="num" id="cx-d28"></td></tr>
+      <tr class="hl"><td>2029년</td><td class="num" id="cx-r29"></td><td class="num" id="cx-d29"></td></tr>
+    </table>
+    <p class="msg" id="cx-msg">취득가, 취득한 해, 거주 기간을 넣어 주십시오.</p>
+  </div>
+  <p class="s" style="margin-top:8px">1세대 1주택을 가정한 참고용 계산이며 세무 상담을 대신하지 않습니다. 재건축 원조합원은 종전 주택을 취득한 해를 넣으면 됩니다.</p>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+function won(m){m=Math.round(m/100)*100;var e=Math.floor(m/10000),r=m%10000;return ((e?e+'억':'')+(r?' '+r.toLocaleString()+'만':'')+' 원').trim()}
+function run(){
+ var sell=parseFloat($('cx-sell').value)*10000,buy=parseFloat($('cx-buy').value)*10000,cost=(parseFloat($('cx-cost').value)||0)*10000,y=parseInt($('cx-year').value,10),live=parseFloat($('cx-live').value);
+ var out=$('cx-out'),msg=$('cx-msg');
+ if(!(sell>0)||!(buy>=0)||isNaN(buy)||!y||isNaN(live)){out.hidden=true;msg.textContent='취득가, 취득한 해, 거주 기간을 넣어 주십시오.';return}
+ if(y<1970||y>2026){out.hidden=true;msg.textContent='취득한 해를 다시 확인해 주십시오.';return}
+ if(sell<=120000){out.hidden=true;msg.textContent='양도가가 12억 원 이하이면 1세대 1주택 비과세 범위라 공제 계산 대상이 아닙니다.';return}
+ var gain0=sell-buy-cost;
+ if(gain0<=0){out.hidden=true;msg.textContent='양도차익이 없어 공제할 금액이 없습니다.';return}
+ if(live<2){out.hidden=true;msg.textContent='거주 기간이 2년 미만이면 1세대 1주택 공제율표가 아니라 일반 공제율(보유 1년마다 2%, 최대 30%)이 적용됩니다. 이 계산기는 거주 2년 이상인 경우만 다룹니다.';return}
+ var gain=gain0*(sell-120000)/sell,notes=[];
+ [[2027,4,4,0],[2028,2,6,200000],[2029,0,8,100000]].forEach(function(c){
+  var h=c[0]-y,hh=Math.min(h,10),lv=Math.min(live,h,10),k=String(c[0]).slice(2);
+  if(h<3){$('cx-r'+k).textContent='보유 3년 미만';$('cx-d'+k).textContent='공제 없음';return}
+  var rate=c[1]*hh+c[2]*lv,ded=gain*rate/100,got=c[3]?Math.min(ded,c[3]):ded;
+  $('cx-r'+k).textContent=rate+'%';$('cx-d'+k).textContent=won(got);
+  if(c[3]&&ded>c[3])notes.push(c[0]+'년에는 '+won(ded-c[3])+'이 한도에 걸립니다.');
+ });
+ out.hidden=false;
+ msg.textContent='12억 원 초과분 양도차익 '+won(gain)+' 기준입니다. '+notes.join(' ');
+}
+['cx-sell','cx-buy','cx-cost','cx-year','cx-live'].forEach(function(i){$(i).addEventListener('input',run)});
+})();
+</script>
+<!--cx-end-->
   <h3>거주 기간이 짧은 경우</h3>
   <p>2029년부터는 보유 기간 공제가 없어지고 거주한 기간에만 연 8%가 적용됩니다.<br>오래 보유했더라도 실제 거주 기간이 짧으면 공제율부터 낮아집니다.</p>
 </section>
