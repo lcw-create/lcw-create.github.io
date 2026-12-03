@@ -84,6 +84,15 @@ ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-si
 .nw{white-space:nowrap}
 @media (max-width:359px){br.l{display:none}}
 footer{padding:24px 20px 40px;border-top:1px solid var(--line);font-size:12px;line-height:1.7;color:var(--gray);display:flex;flex-direction:column;gap:6px}
+/* 앱 받기 고정 바 (26.12.03): 화면 맨 아래에 늘 떠 있습니다. 버튼은 다른 앱 받기 버튼과 같은 data-store="auto"라 기록도 같이 쌓입니다. */
+body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+.dlbar{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(244,241,234,.96);border-top:1px solid #D6CFC1;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.dlbar-in{max-width:520px;margin:0 auto;display:flex;align-items:center;gap:10px}
+.dlbar-in img{flex:none;width:40px;height:40px;border-radius:12px;background:#fff;border:1px solid #D6CFC1}
+.dlbar-tx{flex:1;min-width:0;line-height:1.35}
+.dlbar-tx b{display:block;font-size:15px;font-weight:800;color:#181818}
+.dlbar-tx span{display:block;font-size:12px;color:#68645E;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dlbar a.dlbar-btn{flex:none;display:flex;align-items:center;justify-content:center;height:44px;padding:0 20px;border-radius:14px;background:#181818;color:#fff;font-size:15px;font-weight:700;text-decoration:none;margin:0}
 </style>
 </head>
 <body>
@@ -188,6 +197,7 @@ footer{padding:24px 20px 40px;border-top:1px solid var(--line);font-size:12px;li
 </footer>
 
 </div>
+<div class="dlbar"><div class="dlbar-in"><img src="/mark.png" alt=""><div class="dlbar-tx"><b>배산임수</b><span>하이엔드 아파트 매칭 앱</span></div><a class="dlbar-btn" data-store="auto" href="https://apps.apple.com/kr/app/id6836156299">앱 받기</a></div></div>
 <script>
 {
   // 업체는 경로로 가립니다: /toss/ → toss. 경로가 없으면 direct.
