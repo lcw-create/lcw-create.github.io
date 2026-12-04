@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>내 집 세금, 2027년과 2028년의 차이 | 배산임수</title>
+<meta name="description" content="단지만 고르면 1세대 1주택 양도소득세 장기보유특별공제가 양도 시기별로 얼마나 달라지는지 바로 보입니다.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#111;font-family:"Noto Sans KR",-apple-system,BlinkMacSystemFont,sans-serif;word-break:keep-all;-webkit-font-smoothing:antialiased;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+.wrap{max-width:520px;margin:0 auto;padding:0 20px 40px;display:flex;flex-direction:column;gap:20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:16px 0 0}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:15px}
+.brand img{width:22px;height:22px}
+.op{font-size:11px;color:#595959}
+h1{font-size:28px;line-height:1.3;font-weight:800;letter-spacing:-0.5px;margin:0 0 8px}
+p{margin:0;font-size:15px;line-height:1.65;color:#444}
+.box{background:#f4f4f2;border-radius:20px;padding:20px}
+label{display:block;font-size:13px;font-weight:700;color:#444;margin-top:12px}
+label:first-child{margin-top:0}
+select,input[type=number]{width:100%;margin-top:6px;height:52px;border-radius:14px;border:1px solid #cfcfcb;background:#fff;padding:0 14px;font:inherit;font-size:16px;font-weight:500;color:#111}
+select:focus,input:focus{outline:2px solid #111;outline-offset:1px}
+.res{border:1px solid #111;border-radius:20px;padding:20px}
+.res .ty{font-size:13px;color:#595959;line-height:1.6}
+.res h2{font-size:16px;font-weight:700;margin:16px 0 8px}
+.res h2:first-of-type{margin-top:12px}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:11px 0;border-top:1px solid #dededa}
+.row span{font-size:13px;color:#595959}
+.row b{font-size:20px;font-weight:800;white-space:nowrap}
+.row.first{border-top:0}
+.note{font-size:13px;line-height:1.6;color:#595959;margin-top:8px}
+.fine{font-size:12px;line-height:1.6;color:#595959;margin-top:12px}
+.more{display:inline-block;margin-top:12px;font-size:14px;font-weight:700;color:#111}
+details{margin-top:16px;border-top:1px solid #dededa;padding-top:14px}
+summary{font-size:15px;font-weight:700;cursor:pointer}
+.chk{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:400;margin-top:12px}
+.chk input{width:18px;height:18px;margin:0}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:14px}
+th{font-size:12px;color:#595959;text-align:left;padding:6px 0;font-weight:700}
+td{padding:10px 0;border-top:1px solid #dededa;font-weight:500}
+.num{text-align:right;white-space:nowrap}
+.band{background:#111;color:#fff;border-radius:20px;padding:22px 20px}
+.band .a{font-size:15px;font-weight:500;color:#e6e6e6}
+.band .b{display:flex;align-items:baseline;gap:8px;margin-top:6px}
+.band .b span{font-size:17px;font-weight:700}
+.band .b strong{font-size:46px;line-height:1.1;font-weight:800;letter-spacing:-1px}
+.band .b em{font-style:normal;font-size:20px;font-weight:700}
+.band .c{font-size:12px;color:#bdbdbd;margin-top:6px}
+.prom{font-size:21px;line-height:1.45;font-weight:800;letter-spacing:-0.3px;color:#111}
+.btn{display:flex;align-items:center;justify-content:center;height:56px;border-radius:16px;background:#111;color:#fff;font-size:17px;font-weight:700;text-decoration:none}
+.say{font-size:15px;line-height:1.7;color:#111}
+footer{border-top:1px solid #dededa;padding-top:18px;font-size:13px;line-height:1.7;color:#444}
+footer b{color:#111}
+.dlbar{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid #dededa;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.dlbar-in{max-width:520px;margin:0 auto;display:flex;align-items:center;gap:10px}
+.dlbar-in img{flex:none;width:40px;height:40px;border-radius:12px;background:#fff;border:1px solid #dededa}
+.dlbar-tx{flex:1;min-width:0;line-height:1.35}
+.dlbar-tx b{display:block;font-size:15px;font-weight:800}
+.dlbar-tx span{display:block;font-size:12px;color:#595959;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dlbar a{flex:none;display:flex;align-items:center;justify-content:center;height:46px;padding:0 22px;border-radius:14px;background:#111;color:#fff;font-size:15px;font-weight:700;text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand"><img src="/mark.png" alt="">배산임수</div>
+  <div class="op">운영 블루넥서스 · 중개 한남현대</div>
+</header>
+
+<div>
+  <h1>내 집 세금,<br>2027년과 2028년의 차이</h1>
+  <p>단지만 고르면 바로 보입니다.<br>연락처는 받지 않습니다.</p>
+</div>
+
+<div class="box">
+  <label for="dj">단지</label>
+  <select id="dj"><option value="">단지 선택</option></select>
+</div>
+
+<div class="res" id="res" hidden>
+  <div class="ty" id="ty"></div>
+  <div id="cases"></div>
+  <p class="fine">1세대 1주택 양도소득세 장기보유특별공제를 가정을 두고 계산한 참고용 숫자입니다.<br>취득가와 보유·거주 기간에 따라 달라지므로 개별 세액은 세무사 상담이 필요합니다.</p>
+  <a class="more" id="more" href="#">단지별 자세한 정리 보기</a>
+  <details>
+    <summary>내 취득가로 계산해 보기</summary>
+    <label for="cx-sell">양도가 (억 원)</label>
+    <input id="cx-sell" type="number" inputmode="decimal" step="0.1" min="0">
+    <label for="cx-buy">취득가 (억 원)</label>
+    <input id="cx-buy" type="number" inputmode="decimal" step="0.1" min="0" placeholder="예: 15.5">
+    <label for="cx-cost">취득세 등 필요경비 (억 원, 모르면 비워 두어도 됩니다)</label>
+    <input id="cx-cost" type="number" inputmode="decimal" step="0.01" min="0" placeholder="예: 0.6">
+    <label for="cx-year">취득한 해</label>
+    <input id="cx-year" type="number" inputmode="numeric" min="1970" max="2026" placeholder="예: 2012">
+    <label for="cx-live">지금까지 거주한 기간 (년)</label>
+    <input id="cx-live" type="number" inputmode="numeric" step="1" min="0" max="60" placeholder="예: 8">
+    <label class="chk"><input id="cx-cont" type="checkbox" checked>팔 때까지 계속 거주</label>
+    <table id="cx-out" hidden>
+      <tr><th>양도 시기</th><th class="num">공제율</th><th class="num">공제받는 금액</th></tr>
+      <tr><td>2027년</td><td class="num" id="cx-r27"></td><td class="num" id="cx-d27"></td></tr>
+      <tr><td>2028년</td><td class="num" id="cx-r28"></td><td class="num" id="cx-d28"></td></tr>
+      <tr><td>2029년</td><td class="num" id="cx-r29"></td><td class="num" id="cx-d29"></td></tr>
+    </table>
+    <p class="note" id="cx-msg">취득가, 취득한 해, 거주 기간을 넣어 주십시오.</p>
+    <p class="fine">재건축 원조합원은 종전 주택을 취득한 해를 넣으면 됩니다.</p>
+  </details>
+</div>
+
+<div class="band">
+  <div class="a">40억 이상 하이엔드 아파트</div>
+  <div class="b"><span>매칭 대기</span><strong>273</strong><em>세대</em></div>
+  <div class="c">강남 3구 · 용산구 · 성동구</div>
+</div>
+
+<div>
+  <div class="prom">정하신 값 아래로는<br>연결하지 않습니다.</div>
+  <p style="margin-top:10px">사려는 분도 지금 집이 팔려야 살 수 있어 서로 기다립니다.<br>배산임수는 순서를 한 번에 맞춥니다.</p>
+</div>
+
+<a class="btn" data-store="auto" href="https://apps.apple.com/kr/app/id6836156299">배산임수 앱 받기</a>
+
+<div class="say">모든 집이 바로 이어지지는 않습니다.<br><b>하지만 어디보다 빠르고 정확하게 매칭됩니다.</b></div>
+
+<footer>
+  <b>한남현대 40여 년</b><br>
+  운영 주식회사 블루넥서스<br>
+  중개 한남현대공인중개사사무소
+</footer>
+</div>
+
+<div class="dlbar"><div class="dlbar-in"><img src="/mark.png" alt=""><div class="dlbar-tx"><b>배산임수</b><span>하이엔드 아파트 매칭 앱</span></div><a data-store="auto" href="https://apps.apple.com/kr/app/id6836156299">앱 받기</a></div></div>
+
+<script>
+(function(){
+var D=[{"n":"LG한강자이","y":"65평","p":"60억 원","s":"60.0","u":"/tax/lg-hangang-xi/","c":[{"t":"2009년에 취득한 경우 (취득 24억 6,000만 원)","r":[["2027년 말까지","22억 6,600만 원"],["2028년","20억 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 28억 3,200만 원에 공제율 80%를 적용했습니다. 2028년에는 2억 6,600만 원이 한도에 걸려 공제되지 않습니다. 2029년에는 12억 6,600만 원이 한도에 걸려 공제되지 않습니다."},{"t":"2016년에 취득한 경우 (취득 19억 3,000만 원)","r":[["2027년 말까지","26억 500만 원"],["2028년","20억 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 32억 5,600만 원에 공제율 80%를 적용했습니다. 2028년에는 6억 500만 원이 한도에 걸려 공제되지 않습니다. 2029년에는 16억 500만 원이 한도에 걸려 공제되지 않습니다."}]},{"n":"강남센트럴아이파크","y":"전용 59㎡","p":"28억 4,000만 원","s":"28.4","u":"/tax/gangnam-central-ipark.html","c":[{"t":"2024년에 취득한 경우 (취득 24억 5,000만 원)","r":[["2027년 (보유·거주 3년, 24%)","5,400만 원"],["2028년 (보유·거주 4년, 32%)","7,200만 원"],["2029년 (보유·거주 5년, 40%)","9,000만 원"]],"n":"12억 원 초과분 양도차익 2억 2,500만 원에 보유·거주 1년마다 8%(최대 80%)를 적용했습니다."}]},{"n":"개포자이프레지던스","y":"전용 59㎡","p":"29억 3,000만 원","s":"29.3","u":"/tax/gaepo-xi-presidence.html","c":[{"t":"2023년에 취득한 경우 (취득 21억 4,000만 원)","r":[["2027년 (보유·거주 4년, 32%)","1억 4,900만 원"],["2028년 (보유·거주 5년, 40%)","1억 8,700만 원"],["2029년 (보유·거주 6년, 48%)","2억 2,400만 원"]],"n":"12억 원 초과분 양도차익 4억 6,600만 원에 보유·거주 1년마다 8%(최대 80%)를 적용했습니다."}]},{"n":"갤러리아포레","y":"전용 170㎡","p":"84억 원","s":"84.0","u":"/tax/galleria-foret.html","c":[{"t":"2012년에 취득한 경우 (취득 30억 500만 원)","r":[["2027년 말까지","36억 9,900만 원"],["2028년","20억 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 46억 2,400만 원에 공제율 80%를 적용했습니다. 2028년에는 16억 9,900만 원이 한도에 걸려 공제되지 않습니다. 2029년에는 26억 9,900만 원이 한도에 걸려 공제되지 않습니다."},{"t":"2016년에 취득한 경우 (취득 32억 1,500만 원)","r":[["2027년 말까지","35억 5,500만 원"],["2028년","20억 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 44억 4,400만 원에 공제율 80%를 적용했습니다. 2028년에는 15억 5,500만 원이 한도에 걸려 공제되지 않습니다. 2029년에는 25억 5,500만 원이 한도에 걸려 공제되지 않습니다."}]},{"n":"나인원한남","y":"전용 206㎡","p":"130억 원","s":"130.0","u":"/tax/nine-one-hannam.html","c":[{"t":"2021년에 취득한 경우 (취득 66억 원)","r":[["2027년 (보유·거주 6년, 48%)","27억 8,800만 원"],["2028년 (보유·거주 7년, 56%)","20억 원"],["2029년 (보유·거주 8년, 64%)","10억 원"]],"n":"12억 원 초과분 양도차익 58억 900만 원에 보유·거주 1년마다 8%(최대 80%)를 적용했습니다. 2028년에는 12억 5,300만 원이 한도에 걸려 공제되지 않습니다. 2029년에는 27억 1,800만 원이 한도에 걸려 공제되지 않습니다."}]},{"n":"대치 동부센트레빌","y":"전용 145㎡","p":"58억 원","s":"58.0","u":"/tax/daechi-dongbu-centreville.html","c":[{"t":"2006년에 취득한 경우 (취득 26억 500만 원)","r":[["2027년 말까지","20억 2,700만 원"],["2028년","20억 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 25억 3,400만 원에 공제율 80%를 적용했습니다. 2028년에는 2,700만 원이 한도에 걸려 공제되지 않습니다. 2029년에는 10억 2,700만 원이 한도에 걸려 공제되지 않습니다."},{"t":"2016년에 취득한 경우 (취득 21억 원)","r":[["2027년 말까지","23억 4,800만 원"],["2028년","20억 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 29억 3,400만 원에 공제율 80%를 적용했습니다. 2028년에는 3억 4,800만 원이 한도에 걸려 공제되지 않습니다. 2029년에는 13억 4,800만 원이 한도에 걸려 공제되지 않습니다."}]},{"n":"대치아이파크","y":"전용 84㎡","p":"39억 2,000만 원","s":"39.2","u":"/tax/daechi-ipark.html","c":[{"t":"2008년에 취득한 경우 (취득 12억 3,800만 원)","r":[["2027년 말까지","14억 8,900만 원"],["2028년","14억 8,900만 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 18억 6,100만 원에 공제율 80%를 적용했습니다. 2029년에는 4억 8,900만 원이 한도에 걸려 공제되지 않습니다."},{"t":"2016년에 취득한 경우 (취득 12억 5,500만 원)","r":[["2027년 말까지","14억 7,900만 원"],["2028년","14억 7,900만 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 18억 4,900만 원에 공제율 80%를 적용했습니다. 2029년에는 4억 7,900만 원이 한도에 걸려 공제되지 않습니다."}]},{"n":"도곡렉슬","y":"43평","p":"41억 5,000만 원","s":"41.5","u":"/tax/dogok-rexle/","c":[{"t":"2006년에 취득한 경우 (취득 18억 4,500만 원)","r":[["2027년 말까지","13억 1,100만 원"],["2028년","13억 1,100만 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 16억 3,800만 원에 공제율 80%를 적용했습니다. 2029년에는 3억 1,100만 원이 한도에 걸려 공제되지 않습니다."},{"t":"2016년에 취득한 경우 (취득 14억 6,500만 원)","r":[["2027년 말까지","15억 2,700만 원"],["2028년","15억 2,700만 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 19억 900만 원에 공제율 80%를 적용했습니다. 2029년에는 5억 2,700만 원이 한도에 걸려 공제되지 않습니다."}]},{"n":"디에이치반포라클라스","y":"전용 84㎡","p":"41억 5,000만 원","s":"41.5","u":"/tax/the-h-banpo-lachlas.html","c":[{"t":"2021년에 취득한 경우 (취득 30억 8,000만 원)","r":[["2027년 (보유·거주 6년, 48%)","3억 6,500만 원"],["2028년 (보유·거주 7년, 56%)","4억 2,600만 원"],["2029년 (보유·거주 8년, 64%)","4억 8,700만 원"]],"n":"12억 원 초과분 양도차익 7억 6,100만 원에 보유·거주 1년마다 8%(최대 80%)를 적용했습니다."}]},{"n":"디에이치아너힐즈","y":"전용 84㎡","p":"34억 8,000만 원","s":"34.8","u":"/tax/the-h-honor-hills.html","c":[{"t":"2019년에 취득한 경우 (취득 24억 6,500만 원)","r":[["2027년 (보유·거주 8년, 64%)","4억 2,600만 원"],["2028년 (보유·거주 9년, 72%)","4억 7,900만 원"],["2029년 (보유·거주 10년, 80%)","5억 3,200만 원"]],"n":"12억 원 초과분 양도차익 6억 6,500만 원에 보유·거주 1년마다 8%(최대 80%)를 적용했습니다."}]},{"n":"디에이치자이개포","y":"전용 84㎡","p":"37억 원","s":"37.0","u":"/tax/the-h-xi-gaepo.html","c":[{"t":"2021년에 취득한 경우 (취득 29억 2,500만 원)","r":[["2027년 (보유·거주 6년, 48%)","2억 5,100만 원"],["2028년 (보유·거주 7년, 56%)","2억 9,300만 원"],["2029년 (보유·거주 8년, 64%)","3억 3,500만 원"]],"n":"12억 원 초과분 양도차익 5억 2,400만 원에 보유·거주 1년마다 8%(최대 80%)를 적용했습니다."}]},{"n":"래미안대치팰리스 1단지","y":"전용 94㎡","p":"46억 7,000만 원","s":"46.7","u":"/tax/raemian-daechi-palace-1.html","c":[{"t":"2016년에 취득한 경우 (취득 16억 4,500만 원)","r":[["2027년 말까지","17억 9,800만 원"],["2028년","17억 9,800만 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 22억 4,800만 원에 공제율 80%를 적용했습니다. 2029년에는 7억 9,800만 원이 한도에 걸려 공제되지 않습니다."}]},{"n":"래미안라클래시","y":"전용 71㎡","p":"37억 8,000만 원","s":"37.8","u":"/tax/raemian-laclassy.html","c":[{"t":"2021년에 취득한 경우 (취득 31억 원)","r":[["2027년 (보유·거주 6년, 48%)","2억 2,300만 원"],["2028년 (보유·거주 7년, 56%)","2억 6,000만 원"],["2029년 (보유·거주 8년, 64%)","2억 9,700만 원"]],"n":"12억 원 초과분 양도차익 4억 6,400만 원에 보유·거주 1년마다 8%(최대 80%)를 적용했습니다."}]},{"n":"래미안리더스원","y":"전용 84㎡","p":"40억 원","s":"40.0","u":"/tax/raemian-leaders-one.html","c":[{"t":"2020년에 취득한 경우 (취득 26억 5,000만 원)","r":[["2027년 (보유·거주 7년, 56%)","5억 2,900만 원"],["2028년 (보유·거주 8년, 64%)","6억 500만 원"],["2029년 (보유·거주 9년, 72%)","6억 8,000만 원"]],"n":"12억 원 초과분 양도차익 9억 4,500만 원에 보유·거주 1년마다 8%(최대 80%)를 적용했습니다."}]},{"n":"래미안블레스티지","y":"전용 84㎡","p":"31억 8,500만 원","s":"31.85","u":"/tax/raemian-blestige.html","c":[{"t":"2019년에 취득한 경우 (취득 23억 5,000만 원)","r":[["2027년 (보유·거주 8년, 64%)","3억 3,300만 원"],["2028년 (보유·거주 9년, 72%)","3억 7,500만 원"],["2029년 (보유·거주 10년, 80%)","4억 1,600만 원"]],"n":"12억 원 초과분 양도차익 5억 2,000만 원에 보유·거주 1년마다 8%(최대 80%)를 적용했습니다."}]},{"n":"래미안신반포리오센트","y":"전용 133㎡","p":"49억 5,000만 원","s":"49.5","u":"/tax/raemian-sinbanpo-riocent.html","c":[{"t":"2019년에 취득한 경우 (취득 32억 5,000만 원)","r":[["2027년 (보유·거주 8년, 64%)","8억 2,400만 원"],["2028년 (보유·거주 9년, 72%)","9억 2,700만 원"],["2029년 (보유·거주 10년, 80%)","10억 원"]],"n":"12억 원 초과분 양도차익 12억 8,800만 원에 보유·거주 1년마다 8%(최대 80%)를 적용했습니다. 2029년에는 3,000만 원이 한도에 걸려 공제되지 않습니다."}]},{"n":"래미안신반포팰리스","y":"전용 84㎡","p":"42억 9,500만 원","s":"42.95","u":"/tax/raemian-sinbanpo-palace.html","c":[{"t":"2017년에 취득한 경우 (취득 16억 2,000만 원)","r":[["2027년 말까지","15억 4,200만 원"],["2028년","15억 4,200만 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 19억 2,800만 원에 공제율 80%를 적용했습니다. 2029년에는 5억 4,200만 원이 한도에 걸려 공제되지 않습니다."}]},{"n":"래미안원베일리","y":"전용 84㎡","p":"54억 9,000만 원","s":"54.9","u":"/tax/raemian-one-bailey.html","c":[{"t":"2023년에 취득한 경우 (취득 39억 2,000만 원)","r":[["2027년 (보유·거주 4년, 32%)","3억 9,300만 원"],["2028년 (보유·거주 5년, 40%)","4억 9,100만 원"],["2029년 (보유·거주 6년, 48%)","5억 8,900만 원"]],"n":"12억 원 초과분 양도차익 12억 2,700만 원에 보유·거주 1년마다 8%(최대 80%)를 적용했습니다."}]},{"n":"래미안원펜타스","y":"전용 191㎡","p":"100억 원","s":"100.0","u":"/tax/raemian-one-pentas.html","c":[{"t":"2024년에 취득한 경우 (취득 91억 원)","r":[["2027년 (보유·거주 3년, 24%)","1억 9,000만 원"],["2028년 (보유·거주 4년, 32%)","2억 5,300만 원"],["2029년 (보유·거주 5년, 40%)","3억 1,700만 원"]],"n":"12억 원 초과분 양도차익 7억 9,200만 원에 보유·거주 1년마다 8%(최대 80%)를 적용했습니다."}]},{"n":"래미안첼리투스","y":"전용 124㎡","p":"53억 원","s":"53.0","u":"/tax/raemian-caelitus.html","c":[{"t":"2015년에 취득한 경우 (취득 19억 원)","r":[["2027년 말까지","21억 400만 원"],["2028년","20억 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 26억 3,000만 원에 공제율 80%를 적용했습니다. 2028년에는 1억 400만 원이 한도에 걸려 공제되지 않습니다. 2029년에는 11억 400만 원이 한도에 걸려 공제되지 않습니다."}]},{"n":"래미안퍼스티지","y":"34평","p":"48억 원","s":"48.0","u":"/tax/raemian-firstige/","c":[{"t":"2009년에 취득한 경우 (취득 13억 9,300만 원)","r":[["2027년 말까지","20억 4,400만 원"],["2028년","20억 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 25억 5,500만 원에 공제율 80%를 적용했습니다. 2028년에는 4,400만 원이 한도에 걸려 공제되지 않습니다. 2029년에는 10억 4,400만 원이 한도에 걸려 공제되지 않습니다."},{"t":"2016년에 취득한 경우 (취득 15억 9,800만 원)","r":[["2027년 말까지","19억 2,100만 원"],["2028년","19억 2,100만 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 24억 200만 원에 공제율 80%를 적용했습니다. 2029년에는 9억 2,100만 원이 한도에 걸려 공제되지 않습니다."}]},{"n":"반포래미안아이파크","y":"전용 99㎡","p":"43억 6,000만 원","s":"43.6","u":"/tax/banpo-raemian-ipark.html","c":[{"t":"2018년에 취득한 경우 (취득 26억 원)","r":[["2027년 (보유·거주 9년, 72%)","9억 1,800만 원"],["2028년 (보유·거주 10년, 80%)","10억 2,000만 원"],["2029년 (보유·거주 11년, 80%)","10억 원"]],"n":"12억 원 초과분 양도차익 12억 7,600만 원에 보유·거주 1년마다 8%(최대 80%)를 적용했습니다. 2029년에는 2,000만 원이 한도에 걸려 공제되지 않습니다."}]},{"n":"반포르엘","y":"전용 97㎡","p":"57억 2,000만 원","s":"57.2","u":"/tax/banpo-le-el.html","c":[{"t":"2023년에 취득한 경우 (취득 34억 500만 원)","r":[["2027년 (보유·거주 4년, 32%)","5억 8,500만 원"],["2028년 (보유·거주 5년, 40%)","7억 3,200만 원"],["2029년 (보유·거주 6년, 48%)","8억 7,800만 원"]],"n":"12억 원 초과분 양도차익 18억 2,900만 원에 보유·거주 1년마다 8%(최대 80%)를 적용했습니다."}]},{"n":"반포르엘2차","y":"전용 84㎡","p":"39억 원","s":"39.0","u":"/tax/banpo-le-el-2.html","c":[{"t":"2024년에 취득한 경우 (취득 35억 원)","r":[["2027년 (보유·거주 3년, 24%)","6,600만 원"],["2028년 (보유·거주 4년, 32%)","8,900만 원"],["2029년 (보유·거주 5년, 40%)","1억 1,100만 원"]],"n":"12억 원 초과분 양도차익 2억 7,700만 원에 보유·거주 1년마다 8%(최대 80%)를 적용했습니다."}]},{"n":"반포리체","y":"전용 59㎡","p":"33억 원","s":"33.0","u":"/tax/banpo-riche.html","c":[{"t":"2011년에 취득한 경우 (취득 8억 2,500만 원)","r":[["2027년 말까지","12억 6,000만 원"],["2028년","12억 6,000만 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 15억 7,500만 원에 공제율 80%를 적용했습니다. 2029년에는 2억 6,000만 원이 한도에 걸려 공제되지 않습니다."},{"t":"2016년에 취득한 경우 (취득 9억 8,000만 원)","r":[["2027년 말까지","11억 8,100만 원"],["2028년","11억 8,100만 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 14억 7,600만 원에 공제율 80%를 적용했습니다. 2029년에는 1억 8,100만 원이 한도에 걸려 공제되지 않습니다."}]},{"n":"반포센트럴자이","y":"전용 84㎡","p":"45억 5,000만 원","s":"45.5","u":"/tax/banpo-central-xi.html","c":[{"t":"2020년에 취득한 경우 (취득 29억 8,000만 원)","r":[["2027년 (보유·거주 7년, 56%)","6억 4,700만 원"],["2028년 (보유·거주 8년, 64%)","7억 4,000만 원"],["2029년 (보유·거주 9년, 72%)","8억 3,200만 원"]],"n":"12억 원 초과분 양도차익 11억 5,600만 원에 보유·거주 1년마다 8%(최대 80%)를 적용했습니다."}]},{"n":"반포써밋","y":"전용 84㎡","p":"37억 2,000만 원","s":"37.2","u":"/tax/banpo-summit.html","c":[{"t":"2019년에 취득한 경우 (취득 21억 2,500만 원)","r":[["2027년 (보유·거주 8년, 64%)","6억 9,200만 원"],["2028년 (보유·거주 9년, 72%)","7억 7,800만 원"],["2029년 (보유·거주 10년, 80%)","8억 6,400만 원"]],"n":"12억 원 초과분 양도차익 10억 8,000만 원에 보유·거주 1년마다 8%(최대 80%)를 적용했습니다."}]},{"n":"반포자이","y":"35평","p":"44억 1,700만 원","s":"44.17","u":"/tax/banpo-xi/","c":[{"t":"2009년에 취득한 경우 (취득 11억 2,700만 원)","r":[["2027년 말까지","19억 1,700만 원"],["2028년","19억 1,700만 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 23억 9,600만 원에 공제율 80%를 적용했습니다. 2029년에는 9억 1,700만 원이 한도에 걸려 공제되지 않습니다."},{"t":"2016년에 취득한 경우 (취득 14억 8,200만 원)","r":[["2027년 말까지","17억 1,000만 원"],["2028년","17억 1,000만 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 21억 3,700만 원에 공제율 80%를 적용했습니다. 2029년에는 7억 1,000만 원이 한도에 걸려 공제되지 않습니다."}]},{"n":"반포힐스테이트","y":"전용 155㎡","p":"52억 9,000만 원","s":"52.9","u":"/tax/banpo-hillstate.html","c":[{"t":"2014년에 취득한 경우 (취득 18억 6,000만 원)","r":[["2027년 말까지","21억 2,200만 원"],["2028년","20억 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 26억 5,200만 원에 공제율 80%를 적용했습니다. 2028년에는 1억 2,200만 원이 한도에 걸려 공제되지 않습니다. 2029년에는 11억 2,200만 원이 한도에 걸려 공제되지 않습니다."}]},{"n":"브라이튼여의도","y":"전용 113㎡","p":"46억 4,600만 원","s":"46.46","u":"/tax/brighten-yeouido.html","c":[{"t":"2023년에 취득한 경우 (취득 43억 5,500만 원)","r":[["2027년 (보유·거주 4년, 32%)","6,900만 원"],["2028년 (보유·거주 5년, 40%)","8,600만 원"],["2029년 (보유·거주 6년, 48%)","1억 400만 원"]],"n":"12억 원 초과분 양도차익 2억 1,600만 원에 보유·거주 1년마다 8%(최대 80%)를 적용했습니다."}]},{"n":"삼성동중앙하이츠빌리지","y":"전용 152㎡","p":"41억 3,000만 원","s":"41.3","u":"/tax/samseong-jungang-heights-village.html","c":[{"t":"2008년에 취득한 경우 (취득 20억 5,000만 원)","r":[["2027년 말까지","11억 8,100만 원"],["2028년","11억 8,100만 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 14억 7,600만 원에 공제율 80%를 적용했습니다. 2029년에는 1억 8,100만 원이 한도에 걸려 공제되지 않습니다."},{"t":"2016년에 취득한 경우 (취득 16억 8,200만 원)","r":[["2027년 말까지","13억 8,900만 원"],["2028년","13억 8,900만 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 17억 3,700만 원에 공제율 80%를 적용했습니다. 2029년에는 3억 8,900만 원이 한도에 걸려 공제되지 않습니다."}]},{"n":"서초그랑자이","y":"전용 84㎡","p":"39억 원","s":"39.0","u":"/tax/seocho-gran-xi.html","c":[{"t":"2021년에 취득한 경우 (취득 31억 8,800만 원)","r":[["2027년 (보유·거주 6년, 48%)","2억 3,700만 원"],["2028년 (보유·거주 7년, 56%)","2억 7,600만 원"],["2029년 (보유·거주 8년, 64%)","3억 1,500만 원"]],"n":"12억 원 초과분 양도차익 4억 9,300만 원에 보유·거주 1년마다 8%(최대 80%)를 적용했습니다."}]},{"n":"신반포자이","y":"전용 84㎡","p":"47억 5,000만 원","s":"47.5","u":"/tax/sinbanpo-xi.html","c":[{"t":"2018년에 취득한 경우 (취득 25억 3,500만 원)","r":[["2027년 (보유·거주 9년, 72%)","11억 9,200만 원"],["2028년 (보유·거주 10년, 80%)","13억 2,400만 원"],["2029년 (보유·거주 11년, 80%)","10억 원"]],"n":"12억 원 초과분 양도차익 16억 5,500만 원에 보유·거주 1년마다 8%(최대 80%)를 적용했습니다. 2029년에는 3억 2,400만 원이 한도에 걸려 공제되지 않습니다."}]},{"n":"아이파크삼성동","y":"전용 145㎡","p":"66억 5,000만 원","s":"66.5","u":"/tax/ipark-samseong.html","c":[{"t":"2006년에 취득한 경우 (취득 27억 원)","r":[["2027년 말까지","25억 9,000만 원"],["2028년","20억 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 32억 3,700만 원에 공제율 80%를 적용했습니다. 2028년에는 5억 9,000만 원이 한도에 걸려 공제되지 않습니다. 2029년에는 15억 9,000만 원이 한도에 걸려 공제되지 않습니다."},{"t":"2016년에 취득한 경우 (취득 26억 3,800만 원)","r":[["2027년 말까지","26억 3,000만 원"],["2028년","20억 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 32억 8,800만 원에 공제율 80%를 적용했습니다. 2028년에는 6억 3,000만 원이 한도에 걸려 공제되지 않습니다. 2029년에는 16억 3,000만 원이 한도에 걸려 공제되지 않습니다."}]},{"n":"아크로리버뷰신반포","y":"전용 78㎡","p":"45억 5,000만 원","s":"45.5","u":"/tax/acro-river-view.html","c":[{"t":"2018년에 취득한 경우 (취득 25억 6,500만 원)","r":[["2027년 (보유·거주 9년, 72%)","10억 5,200만 원"],["2028년 (보유·거주 10년, 80%)","11억 6,900만 원"],["2029년 (보유·거주 11년, 80%)","10억 원"]],"n":"12억 원 초과분 양도차익 14억 6,100만 원에 보유·거주 1년마다 8%(최대 80%)를 적용했습니다. 2029년에는 1억 6,900만 원이 한도에 걸려 공제되지 않습니다."}]},{"n":"아크로리버파크","y":"전용 84㎡","p":"53억 9,000만 원","s":"53.9","u":"/tax/acro-river-park.html","c":[{"t":"2016년에 취득한 경우 (취득 18억 8,000만 원)","r":[["2027년 말까지","21억 8,300만 원"],["2028년","20억 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 27억 2,900만 원에 공제율 80%를 적용했습니다. 2028년에는 1억 8,300만 원이 한도에 걸려 공제되지 않습니다. 2029년에는 11억 8,300만 원이 한도에 걸려 공제되지 않습니다."}]},{"n":"아크로서울포레스트","y":"전용 159㎡","p":"117억 원","s":"117.0","u":"/tax/acro-seoul-forest.html","c":[{"t":"2020년에 취득한 경우 (취득 54억 5,000만 원)","r":[["2027년 (보유·거주 7년, 56%)","31억 4,100만 원"],["2028년 (보유·거주 8년, 64%)","20억 원"],["2029년 (보유·거주 9년, 72%)","10억 원"]],"n":"12억 원 초과분 양도차익 56억 900만 원에 보유·거주 1년마다 8%(최대 80%)를 적용했습니다. 2028년에는 15억 9,000만 원이 한도에 걸려 공제되지 않습니다. 2029년에는 30억 3,800만 원이 한도에 걸려 공제되지 않습니다."}]},{"n":"용산센트럴파크","y":"전용 114㎡","p":"39억 원","s":"39.0","u":"/tax/yongsan-central-park.html","c":[{"t":"2020년에 취득한 경우 (취득 29억 원)","r":[["2027년 (보유·거주 7년, 56%)","3억 8,800만 원"],["2028년 (보유·거주 8년, 64%)","4억 4,300만 원"],["2029년 (보유·거주 9년, 72%)","4억 9,800만 원"]],"n":"12억 원 초과분 양도차익 6억 9,200만 원에 보유·거주 1년마다 8%(최대 80%)를 적용했습니다."}]},{"n":"타워팰리스 1차","y":"66평","p":"56억 원","s":"56.0","u":"/tax/tower-palace-1/","c":[{"t":"2006년에 취득한 경우 (취득 24억 원)","r":[["2027년 말까지","20억 1,100만 원"],["2028년","20억 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 25억 1,400만 원에 공제율 80%를 적용했습니다. 2028년에는 1,100만 원이 한도에 걸려 공제되지 않습니다. 2029년에는 10억 1,100만 원이 한도에 걸려 공제되지 않습니다."},{"t":"2016년에 취득한 경우 (취득 22억 5,000만 원)","r":[["2027년 말까지","21억 600만 원"],["2028년","20억 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 26억 3,200만 원에 공제율 80%를 적용했습니다. 2028년에는 1억 600만 원이 한도에 걸려 공제되지 않습니다. 2029년에는 11억 600만 원이 한도에 걸려 공제되지 않습니다."}]},{"n":"타워팰리스 2차","y":"전용 164㎡","p":"52억 5,000만 원","s":"52.5","u":"/tax/tower-palace-2.html","c":[{"t":"2008년에 취득한 경우 (취득 21억 500만 원)","r":[["2027년 말까지","19억 4,100만 원"],["2028년","19억 4,100만 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 24억 2,600만 원에 공제율 80%를 적용했습니다. 2029년에는 9억 4,100만 원이 한도에 걸려 공제되지 않습니다."},{"t":"2016년에 취득한 경우 (취득 18억 5,000만 원)","r":[["2027년 말까지","20억 9,800만 원"],["2028년","20억 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 26억 2,300만 원에 공제율 80%를 적용했습니다. 2028년에는 9,800만 원이 한도에 걸려 공제되지 않습니다. 2029년에는 10억 9,800만 원이 한도에 걸려 공제되지 않습니다."}]},{"n":"타워팰리스 3차","y":"전용 141㎡","p":"44억 5,000만 원","s":"44.5","u":"/tax/tower-palace-3.html","c":[{"t":"2009년에 취득한 경우 (취득 19억 5,000만 원)","r":[["2027년 말까지","14억 6,100만 원"],["2028년","14억 6,100만 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 18억 2,600만 원에 공제율 80%를 적용했습니다. 2029년에는 4억 6,100만 원이 한도에 걸려 공제되지 않습니다."},{"t":"2016년에 취득한 경우 (취득 19억 500만 원)","r":[["2027년 말까지","14억 8,700만 원"],["2028년","14억 8,700만 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 18억 5,900만 원에 공제율 80%를 적용했습니다. 2029년에는 4억 8,700만 원이 한도에 걸려 공제되지 않습니다."}]},{"n":"트리마제","y":"전용 84㎡","p":"52억 5,000만 원","s":"52.5","u":"/tax/trimage.html","c":[{"t":"2017년에 취득한 경우 (취득 15억 500만 원)","r":[["2027년 (보유·거주 10년, 80%)","23억 1,100만 원"],["2028년 (보유·거주 11년, 80%)","20억 원"],["2029년 (보유·거주 12년, 80%)","10억 원"]],"n":"12억 원 초과분 양도차익 28억 8,900만 원에 보유·거주 1년마다 8%(최대 80%)를 적용했습니다. 2028년에는 3억 1,100만 원이 한도에 걸려 공제되지 않습니다. 2029년에는 13억 1,100만 원이 한도에 걸려 공제되지 않습니다."}]},{"n":"한남더힐","y":"전용 235㎡","p":"127억 7,000만 원","s":"127.7","u":"/tax/hannam-the-hill.html","c":[{"t":"2014년에 취득한 경우 (취득 41억 4,800만 원)","r":[["2027년 말까지","62억 4,900만 원"],["2028년","20억 원"],["2029년부터","10억 원"]],"n":"12억 원 초과분 양도차익 78억 1,200만 원에 공제율 80%를 적용했습니다. 2028년에는 42억 4,900만 원이 한도에 걸려 공제되지 않습니다. 2029년에는 52억 4,900만 원이 한도에 걸려 공제되지 않습니다."}]}];
+var $=function(i){return document.getElementById(i)};
+var sel=$('dj');
+D.forEach(function(d,i){var o=document.createElement('option');o.value=i;o.textContent=d.n;sel.appendChild(o)});
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
+sel.addEventListener('change',function(){
+ var d=D[sel.value],res=$('res');
+ if(!d){res.hidden=true;return}
+ $('ty').textContent=d.n+' '+d.y+'을 '+d.p+'에 양도하는 경우';
+ var box=$('cases');box.textContent='';
+ d.c.forEach(function(c){
+  box.appendChild(el('h2','',c.t));
+  c.r.forEach(function(r,k){var row=el('div','row'+(k?'':' first'));row.appendChild(el('span','',r[0]+' 공제받는 금액'));row.appendChild(el('b','',r[1]));box.appendChild(row)});
+  box.appendChild(el('p','note',c.n));
+ });
+ $('more').href=d.u+location.search;
+ $('cx-sell').value=d.s;run();
+ res.hidden=false;
+ try{res.scrollIntoView({behavior:'smooth',block:'start'})}catch(e){}
+});
+function won(m){m=Math.round(m/100)*100;var e=Math.floor(m/10000),r=m%10000;return ((e?e+'억':'')+(r?' '+r.toLocaleString()+'만':'')+' 원').trim()}
+function run(){
+ var sell=parseFloat($('cx-sell').value)*10000,buy=parseFloat($('cx-buy').value)*10000,cost=(parseFloat($('cx-cost').value)||0)*10000,y=parseInt($('cx-year').value,10),live=Math.floor(parseFloat($('cx-live').value)),cont=$('cx-cont').checked;
+ var out=$('cx-out'),msg=$('cx-msg');
+ if(!(sell>0)||!(buy>=0)||isNaN(buy)||!y||isNaN(live)||live<0){out.hidden=true;msg.textContent='취득가, 취득한 해, 거주 기간을 넣어 주십시오.';return}
+ if(y<1970||y>2026){out.hidden=true;msg.textContent='취득한 해를 다시 확인해 주십시오.';return}
+ if(sell<=120000){out.hidden=true;msg.textContent='양도가가 12억 원 이하이고 1세대 1주택 비과세 요건을 갖추었다면 양도세가 없어 공제를 계산할 필요가 없습니다.';return}
+ var gain0=sell-buy-cost;
+ if(gain0<=0){out.hidden=true;msg.textContent='양도차익이 없어 공제할 금액이 없습니다.';return}
+ var gain=gain0*(sell-120000)/sell,notes=[],short=false;
+ [[2027,4,4,0],[2028,2,6,200000],[2029,0,8,100000]].forEach(function(c){
+  var h=c[0]-y,k=String(c[0]).slice(2),lv=Math.min(live+(cont?c[0]-2026:0),h);
+  if(h<3){$('cx-r'+k).textContent='보유 3년 미만';$('cx-d'+k).textContent='공제 없음';return}
+  if(lv<2){short=true;$('cx-r'+k).textContent='거주 2년 미만';$('cx-d'+k).textContent='일반 공제율';return}
+  var rate=c[1]*Math.min(h,10)+c[2]*Math.min(lv,10),ded=gain*rate/100,got=c[3]?Math.min(ded,c[3]):ded;
+  $('cx-r'+k).textContent=rate+'%';$('cx-d'+k).textContent=won(got);
+  if(c[3]&&ded>c[3])notes.push(c[0]+'년에는 '+won(ded-c[3])+'이 한도에 걸립니다.');
+ });
+ out.hidden=false;
+ var t='12억 원 초과분 양도차익 '+won(gain)+' 기준이며, 각 해 연말에 판다고 보고 계산했습니다. ';
+ if(notes.length)t+=notes.join(' ')+' ';
+ if(short)t+='거주 2년 미만인 해는 1세대 1주택 공제율이 아니라 더 낮은 일반 공제율이 적용되어 여기서는 계산하지 않습니다. ';
+ t+='취득한 달보다 이른 달에 팔면 보유 연수가 1년 적게 잡힐 수 있습니다.';
+ msg.textContent=t;
+}
+['cx-sell','cx-buy','cx-cost','cx-year','cx-live','cx-cont'].forEach(function(i){$(i).addEventListener('input',run);$(i).addEventListener('change',run)});
+})();
+</script>
+<script>
+{
+  // 세제 광고 안내 페이지. 업체는 ?c= 값 앞부분으로 가립니다: tax_toss → toss, tax_li → linkedin, tax_meta → meta.
+  const q = new URLSearchParams(location.search);
+  let c = (q.get('c') || '').toLowerCase();
+  if (!/^[a-z0-9_]{1,40}$/.test(c)) c = 'tax_calc_direct';
+  const m = c.match(/^tax_(toss|li|meta)/);
+  const vendor = m ? ({toss: 'toss', li: 'linkedin', meta: 'meta'})[m[1]] : 'direct';
+  const PT = '';
+  const ios = 'https://apps.apple.com/kr/app/id6836156299?mt=8&ct=' + encodeURIComponent(c) + (PT ? '&pt=' + encodeURIComponent(PT) : '');
+  const and = 'https://play.google.com/store/apps/details?id=kr.bsis.app&referrer=' +
+    encodeURIComponent('utm_source=' + vendor + '&utm_medium=ad&utm_campaign=' + c);
+  const ua = navigator.userAgent || '';
+  const isAnd = /Android/i.test(ua);
+  const os = isAnd ? 'android' : (/iPhone|iPad|iPod/i.test(ua) ? 'ios' : 'other');
+  for (const a of document.querySelectorAll('[data-store=ios]')) a.href = ios;
+  for (const a of document.querySelectorAll('[data-store=and]')) a.href = and;
+  for (const a of document.querySelectorAll('[data-store=auto]')) a.href = isAnd ? and : ios;
+
+  // 방문·클릭·머문 시간 기록: 12월 0원 프로모션과 같은 구글 시트(Apps Script 웹 앱)로 보냅니다. 개인정보는 보내지 않습니다.
+  const TRACK = 'https://script.google.com/macros/s/AKfycby--TKCQDXZ9Q1i8g6WRHRFmEN6qbVRzqxdC-wDRfA0PW5IiZYBRQVBllM7BE6M-MGK/exec';
+  const vid = Math.random().toString(36).slice(2, 10);
+  let ref = '';
+  try { ref = document.referrer ? new URL(document.referrer).hostname : ''; } catch (e) {}
+  const send = (ev, target, dur) => {
+    if (!TRACK) return;
+    const o = { ev, target: target || '', vendor, cr: c, os, ref, vid };
+    if (dur !== undefined) o.dur = String(dur);
+    const body = new URLSearchParams(o);
+    try {
+      if (!(navigator.sendBeacon && navigator.sendBeacon(TRACK, body))) {
+        fetch(TRACK, { method: 'POST', body, mode: 'no-cors', keepalive: true });
+      }
+    } catch (e) {}
+  };
+  send('view');
+  for (const a of document.querySelectorAll('[data-store]')) {
+    a.addEventListener('click', () => {
+      const t = a.dataset.store === 'auto' ? (isAnd ? 'and' : 'ios') : a.dataset.store;
+      send('click_store', t);
+    });
+  }
+  // 머문 시간: 페이지가 화면에 떠 있던 시간만 셉니다(다른 앱·탭으로 넘어가 있던 시간은 뺍니다).
+  // 화면이 가려질 때(나가거나 스토어로 넘어갈 때)와 10·30·60·180초가 될 때 그때까지의 누적 초를 보냅니다.
+  // 시트에서는 같은 방문 ID의 가장 큰 값을 그 방문의 머문 시간으로 봅니다. 30분(1800초)이 넘으면 1800으로 보냅니다.
+  let shown = 0;
+  let since = document.visibilityState === 'visible' ? Date.now() : 0;
+  let lastSent = -1;
+  const marks = [10, 30, 60, 180];
+  const secs = () => Math.floor((shown + (since ? Date.now() - since : 0)) / 1000);
+  const report = () => {
+    const s = Math.min(secs(), 1800);
+    if (s === lastSent) return;
+    lastSent = s;
+    send('stay', '', s);
+  };
+  const pause = () => { if (since) { shown += Date.now() - since; since = 0; } report(); };
+  const resume = () => { if (!since) since = Date.now(); };
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') pause(); else resume(); });
+  window.addEventListener('pagehide', pause);
+  window.addEventListener('pageshow', (e) => { if (e.persisted) resume(); });
+  const tick = setInterval(() => {
+    if (!since) return;
+    const s = secs();
+    let hit = false;
+    while (marks.length && s >= marks[0]) { marks.shift(); hit = true; }
+    if (hit) report();
+    if (!marks.length) clearInterval(tick);
+  }, 1000);
+}
+</script>
+</body>
+</html>
